@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:34:17.903Z",
+  "generatedAt": "2026-12-10T19:48:04.834Z",
   "month": "2026-12",
   "label": "December 2026",
   "region": "US",
@@ -18,7 +18,7 @@
       ],
       "voteAverage": 7.8,
       "voteCount": 4,
-      "popularity": 3.5246,
+      "popularity": 2.3007,
       "posterUrl": "https://image.tmdb.org/t/p/w185/r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1567975",
       "letterboxdUrl": "https://letterboxd.com/search/an%20open%20field/",
@@ -41,7 +41,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.228,
+      "popularity": 0.307,
       "posterUrl": "https://image.tmdb.org/t/p/w185/aBsyCVYp6sucCqWrWMCdQvavhgx.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1628114",
       "letterboxdUrl": "https://letterboxd.com/search/Bird%20World/",
@@ -59,9 +59,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 4,
-      "voteCount": 10,
-      "popularity": 8.6146,
+      "voteAverage": 4.333,
+      "voteCount": 9,
+      "popularity": 6.7615,
       "posterUrl": "https://image.tmdb.org/t/p/w185/oVxkhheRVWSacimUZBuMemQX85E.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/939541",
       "letterboxdUrl": "https://letterboxd.com/search/Christmas%20at%20the%20Kringles/",
@@ -81,7 +81,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2039,
+      "popularity": 0.2189,
       "posterUrl": "https://image.tmdb.org/t/p/w185/xXH7dOwFcJO8HS8cTPQgRb2AzO4.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1678554",
       "letterboxdUrl": "https://letterboxd.com/search/Christmas%20Spirit/",
@@ -101,7 +101,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.9493,
+      "popularity": 0.8239,
       "posterUrl": "https://image.tmdb.org/t/p/w185/hjDTeZ4DyrFWVVRrVaiPVWrqKZa.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1858589",
       "letterboxdUrl": "https://letterboxd.com/search/Class%20Photo/",
@@ -122,9 +122,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.347,
-      "voteCount": 414,
-      "popularity": 7.3278,
+      "voteAverage": 7.346,
+      "voteCount": 415,
+      "popularity": 7.1682,
       "posterUrl": "https://image.tmdb.org/t/p/w185/89wNiexZdvLQ41OQWIsQy4O6jAQ.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/774370",
       "letterboxdUrl": "https://letterboxd.com/search/Dog%20Man/",
@@ -145,9 +145,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 5.167,
+      "voteAverage": 5.5,
       "voteCount": 6,
-      "popularity": 2.8925,
+      "popularity": 2.9216,
       "posterUrl": "https://image.tmdb.org/t/p/w185/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1443151",
       "letterboxdUrl": "https://letterboxd.com/search/Double%20Trouble/",
@@ -170,7 +170,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2775,
+      "popularity": 0.1718,
       "posterUrl": "https://image.tmdb.org/t/p/w185/eXCEclQhGBDIrQckx4i1lMk9k80.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1857193",
       "letterboxdUrl": "https://letterboxd.com/search/Footfall/",
@@ -184,13 +184,13 @@
       "monthDigitalEvents": [
         {
           "date": "2026-12-01",
-          "note": "",
+          "note": "US streaming premiere as Watch Me",
           "kind": "first_digital"
         }
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.6072,
+      "popularity": 0.7113,
       "posterUrl": "https://image.tmdb.org/t/p/w185/5duadjRUPyXzHiVzd0YV89koNnx.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1363043",
       "letterboxdUrl": "https://letterboxd.com/search/ForeFans/",
@@ -210,7 +210,7 @@
       ],
       "voteAverage": 10,
       "voteCount": 1,
-      "popularity": 2.0933,
+      "popularity": 2.1067,
       "posterUrl": "https://image.tmdb.org/t/p/w185/b76W8HKf1dOUBXNjlTHBgY5eSce.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1568267",
       "letterboxdUrl": "https://letterboxd.com/search/God%20with%20Us/",
@@ -230,7 +230,7 @@
       ],
       "voteAverage": 8,
       "voteCount": 1,
-      "popularity": 1.0684,
+      "popularity": 0.9465,
       "posterUrl": "https://image.tmdb.org/t/p/w185/mE9pd1tHBh9oLDGdqa211US8NA0.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1841488",
       "letterboxdUrl": "https://letterboxd.com/search/Heal%20with%20The%20Princess%20of%20Wales/",
@@ -238,6 +238,26 @@
         "Peacock Premium",
         "Peacock Premium Plus"
       ]
+    },
+    {
+      "id": 1866581,
+      "title": "Hillsborough Road",
+      "releaseDate": "2026-12-01",
+      "firstDigitalDate": "2026-12-01",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-01",
+          "note": "Bloodstream TV Premiere",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.7735,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/wIBXFEBoeWt6B5FzHF4VSt6SA3h.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1866581",
+      "letterboxdUrl": "https://letterboxd.com/search/Hillsborough%20Road/",
+      "providers": []
     },
     {
       "id": 1863144,
@@ -253,11 +273,13 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.1164,
+      "popularity": 2.5808,
       "posterUrl": "https://image.tmdb.org/t/p/w185/fqa1cvsxgY950snlJJskoyuiOB.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1863144",
       "letterboxdUrl": "https://letterboxd.com/search/Hollywoods/",
-      "providers": []
+      "providers": [
+        "Bloodstream"
+      ]
     },
     {
       "id": 1540678,
@@ -273,10 +295,30 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 1.5336,
+      "popularity": 1.5814,
       "posterUrl": "https://image.tmdb.org/t/p/w185/9zEKSV7fc1yVOwgN9UlDk0RlYwo.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1540678",
       "letterboxdUrl": "https://letterboxd.com/search/How%20to%20Kill%20Your%20Family%20On%20Christmas/",
+      "providers": []
+    },
+    {
+      "id": 1780163,
+      "title": "I'm Chris Hansen",
+      "releaseDate": "2026-12-01",
+      "firstDigitalDate": "2026-12-01",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-01",
+          "note": "TruBlu",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.7361,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/iKehD0pp1TGIQPGNisE9jGO3uaT.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1780163",
+      "letterboxdUrl": "https://letterboxd.com/search/I'm%20Chris%20Hansen/",
       "providers": []
     },
     {
@@ -293,7 +335,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 1.8563,
+      "popularity": 1.3778,
       "posterUrl": "https://image.tmdb.org/t/p/w185/3nx8JV4jITiBirlwVAPa3P42f4D.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1771850",
       "letterboxdUrl": "https://letterboxd.com/search/Ice%20Bros/",
@@ -313,7 +355,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.9046,
+      "popularity": 1.2329,
       "posterUrl": "https://image.tmdb.org/t/p/w185/pwLQA4dir1QY3RzPOWb89yXsWNv.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1219507",
       "letterboxdUrl": "https://letterboxd.com/search/In%20Transit/",
@@ -323,8 +365,8 @@
       ]
     },
     {
-      "id": 1718788,
-      "title": "LATE NIGHT WITH NOBODY",
+      "id": 1866411,
+      "title": "It's Just A Movie",
       "releaseDate": "2026-12-01",
       "firstDigitalDate": "2026-12-01",
       "monthDigitalEvents": [
@@ -336,10 +378,10 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.8597,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/8nRiv0tEhwZdc8QIYT0RnCxPV8N.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1718788",
-      "letterboxdUrl": "https://letterboxd.com/search/LATE%20NIGHT%20WITH%20NOBODY/",
+      "popularity": 0.0514,
+      "posterUrl": "",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1866411",
+      "letterboxdUrl": "https://letterboxd.com/search/It's%20Just%20A%20Movie/",
       "providers": []
     },
     {
@@ -356,10 +398,30 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.3698,
+      "popularity": 0.4197,
       "posterUrl": "https://image.tmdb.org/t/p/w185/fv9YmUXvTJuUABELF9aBiCtqfPR.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1760937",
       "letterboxdUrl": "https://letterboxd.com/search/Merry%20Christmas%2C%20Dude./",
+      "providers": []
+    },
+    {
+      "id": 1855913,
+      "title": "Michael Glatzmaier: Live at the Blue Door Theater",
+      "releaseDate": "2026-12-01",
+      "firstDigitalDate": "2026-12-01",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-01",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.1918,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/91Wy8ti5iSe0OUu1a9cbPHCeqiE.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1855913",
+      "letterboxdUrl": "https://letterboxd.com/search/Michael%20Glatzmaier%3A%20Live%20at%20the%20Blue%20Door%20Theater/",
       "providers": []
     },
     {
@@ -374,9 +436,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.544,
-      "voteCount": 1183,
-      "popularity": 33.7268,
+      "voteAverage": 7.536,
+      "voteCount": 1186,
+      "popularity": 32.0429,
       "posterUrl": "https://image.tmdb.org/t/p/w185/pu2VxGlpGwffOx292w18b1tv96j.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1288445",
       "letterboxdUrl": "https://letterboxd.com/search/Mutiny/",
@@ -402,7 +464,7 @@
       ],
       "voteAverage": 8.5,
       "voteCount": 2,
-      "popularity": 0.974,
+      "popularity": 1.2044,
       "posterUrl": "https://image.tmdb.org/t/p/w185/qWo7cco1odg9IKob0x1aVtuOCLW.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1596295",
       "letterboxdUrl": "https://letterboxd.com/search/One%20in%20a%20Million/",
@@ -422,7 +484,7 @@
       ],
       "voteAverage": 8,
       "voteCount": 1,
-      "popularity": 0.395,
+      "popularity": 0.4491,
       "posterUrl": "https://image.tmdb.org/t/p/w185/UBENoUEUUk7YojDi2klnjpODyw.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1358579",
       "letterboxdUrl": "https://letterboxd.com/search/Or%20Something/",
@@ -445,7 +507,7 @@
       ],
       "voteAverage": 6,
       "voteCount": 16,
-      "popularity": 1.1355,
+      "popularity": 1.4126,
       "posterUrl": "https://image.tmdb.org/t/p/w185/gQRaEoRd1fv1A3orWOA9AdSrIjz.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1073572",
       "letterboxdUrl": "https://letterboxd.com/search/Out%20Standing/",
@@ -465,7 +527,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.0745,
+      "popularity": 0.0695,
       "posterUrl": "https://image.tmdb.org/t/p/w185/qC1ZbQbcVGPoN9GtM1A3qJiiWQR.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1857671",
       "letterboxdUrl": "https://letterboxd.com/search/plastic%20bags%20drifting%20through%20the%20wind%2C%20sixteen%20miles%20away%20on%20sixteen%20millimeter/",
@@ -485,7 +547,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.1422,
+      "popularity": 0.3236,
       "posterUrl": "https://image.tmdb.org/t/p/w185/73mifVU6kmLSaXtLeII5AUfklJO.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1858228",
       "letterboxdUrl": "https://letterboxd.com/search/Purple%20Bummer/",
@@ -505,7 +567,7 @@
       ],
       "voteAverage": 8.282,
       "voteCount": 55,
-      "popularity": 1.0277,
+      "popularity": 1.2175,
       "posterUrl": "https://image.tmdb.org/t/p/w185/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1426451",
       "letterboxdUrl": "https://letterboxd.com/search/Risa%20and%20the%20Wind%20Phone/",
@@ -523,9 +585,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 6.667,
+      "voteAverage": 4.5,
       "voteCount": 3,
-      "popularity": 3.4129,
+      "popularity": 2.6463,
       "posterUrl": "https://image.tmdb.org/t/p/w185/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1596266",
       "letterboxdUrl": "https://letterboxd.com/search/Seized/",
@@ -548,7 +610,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.4664,
+      "popularity": 0.3589,
       "posterUrl": "https://image.tmdb.org/t/p/w185/qkDfikClvmUwPXngJVeqSZKCLii.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1702771",
       "letterboxdUrl": "https://letterboxd.com/search/Since%20We%E2%80%99ve%20No%20Place%20To%20Go/",
@@ -567,8 +629,8 @@
         }
       ],
       "voteAverage": 6.461,
-      "voteCount": 583,
-      "popularity": 157.3736,
+      "voteCount": 623,
+      "popularity": 104.7562,
       "posterUrl": "https://image.tmdb.org/t/p/w185/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1153576",
       "letterboxdUrl": "https://letterboxd.com/search/Street%20Fighter/",
@@ -588,7 +650,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2816,
+      "popularity": 0.2905,
       "posterUrl": "https://image.tmdb.org/t/p/w185/clEqVEuPSbaa7217SRm1mRFQYDK.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1693704",
       "letterboxdUrl": "https://letterboxd.com/search/Study%20Hall/",
@@ -608,10 +670,30 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2094,
+      "popularity": 0.3517,
       "posterUrl": "https://image.tmdb.org/t/p/w185/1t1OMX2I8btSdVu7dYAlUs9xrA2.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1793980",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Farm/",
+      "providers": []
+    },
+    {
+      "id": 1723863,
+      "title": "The Fated Hour",
+      "releaseDate": "2026-12-01",
+      "firstDigitalDate": "2026-12-01",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-01",
+          "note": "Shudder",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.5245,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/4QsLnxCyqtlt4AxOVYjOXkUtf6z.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1723863",
+      "letterboxdUrl": "https://letterboxd.com/search/The%20Fated%20Hour/",
       "providers": []
     },
     {
@@ -628,7 +710,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.3267,
+      "popularity": 0.2162,
       "posterUrl": "https://image.tmdb.org/t/p/w185/8993B1Socl3armCoCXB3uYW9zaH.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1857230",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Gen-Z%20Ai%20Backlash!/",
@@ -646,9 +728,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.7,
-      "voteCount": 16,
-      "popularity": 15.7083,
+      "voteAverage": 7.813,
+      "voteCount": 24,
+      "popularity": 9.7418,
       "posterUrl": "https://image.tmdb.org/t/p/w185/d0H0ItSIMgv9OXvvseDstol38PR.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1547905",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Night%20Driver/",
@@ -668,7 +750,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.7135,
+      "popularity": 0.6409,
       "posterUrl": "https://image.tmdb.org/t/p/w185/3GFyoBwbi9wR5UFT4DdAwYskuVU.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1795920",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Renaissance%20of%20Oddity%20Todd/",
@@ -686,9 +768,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.3,
-      "voteCount": 3,
-      "popularity": 8.7022,
+      "voteAverage": 7.625,
+      "voteCount": 4,
+      "popularity": 5.4926,
       "posterUrl": "https://image.tmdb.org/t/p/w185/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1249202",
       "letterboxdUrl": "https://letterboxd.com/search/Trust%20Me%2C%20I'm%20a%20Doctor/",
@@ -706,9 +788,9 @@
           "kind": "followup_digital"
         }
       ],
-      "voteAverage": 6.955,
-      "voteCount": 847,
-      "popularity": 32.0904,
+      "voteAverage": 6.946,
+      "voteCount": 853,
+      "popularity": 26.4454,
       "posterUrl": "https://image.tmdb.org/t/p/w185/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1283515",
       "letterboxdUrl": "https://letterboxd.com/search/Verity/",
@@ -732,9 +814,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.18,
-      "voteCount": 405,
-      "popularity": 163.7405,
+      "voteAverage": 7.187,
+      "voteCount": 446,
+      "popularity": 101.9636,
       "posterUrl": "https://image.tmdb.org/t/p/w185/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1255833",
       "letterboxdUrl": "https://letterboxd.com/search/Whalefall/",
@@ -754,54 +836,11 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.7199,
+      "popularity": 0.769,
       "posterUrl": "",
       "tmdbUrl": "https://www.themoviedb.org/movie/1592881",
       "letterboxdUrl": "https://letterboxd.com/search/Yellow%20Lights/",
       "providers": []
-    },
-    {
-      "id": 1861079,
-      "title": "Charli xcx: Live from Apple Music Hall",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 10,
-      "voteCount": 2,
-      "popularity": 0.6569,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/fkqnoxN1Rjqbc3UxqJVqIvMb7sR.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1861079",
-      "letterboxdUrl": "https://letterboxd.com/search/Charli%20xcx%3A%20Live%20from%20Apple%20Music%20Hall/",
-      "providers": []
-    },
-    {
-      "id": 1588626,
-      "title": "In a Holidaze",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "Netflix",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 6.5,
-      "voteCount": 77,
-      "popularity": 60.6559,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1588626",
-      "letterboxdUrl": "https://letterboxd.com/search/In%20a%20Holidaze/",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
     },
     {
       "id": 1422041,
@@ -815,37 +854,14 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.792,
-      "voteCount": 303,
-      "popularity": 42.7965,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+      "voteAverage": 7.806,
+      "voteCount": 324,
+      "popularity": 44.9374,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1422041",
       "letterboxdUrl": "https://letterboxd.com/search/LA%20BOLA%20NEGRA/",
       "providers": [
         "Netflix"
-      ]
-    },
-    {
-      "id": 1858155,
-      "title": "Making LA BOLA NEGRA",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.9479,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/sUwMy8EsWOvHYGzfLuG1akG58pd.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1858155",
-      "letterboxdUrl": "https://letterboxd.com/search/Making%20LA%20BOLA%20NEGRA/",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -860,9 +876,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 8.2,
+      "voteAverage": 8.4,
       "voteCount": 5,
-      "popularity": 5.588,
+      "popularity": 4.2319,
       "posterUrl": "https://image.tmdb.org/t/p/w185/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1841173",
       "letterboxdUrl": "https://letterboxd.com/search/Marcos%3A%20Another%20World%20Is%20Possible/",
@@ -870,46 +886,6 @@
         "Netflix",
         "Netflix Standard with Ads"
       ]
-    },
-    {
-      "id": 1337055,
-      "title": "Perfectly Imperfect",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 1.1947,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1337055",
-      "letterboxdUrl": "https://letterboxd.com/search/Perfectly%20Imperfect/",
-      "providers": []
-    },
-    {
-      "id": 1809163,
-      "title": "Public Deadline",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "https://reveel.net/programs/1305428/public-deadline",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.1072,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/aTUqJehf51Op5PzVh2arz5JVrzi.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1809163",
-      "letterboxdUrl": "https://letterboxd.com/search/Public%20Deadline/",
-      "providers": []
     },
     {
       "id": 1340210,
@@ -925,54 +901,11 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.0832,
+      "popularity": 0.1437,
       "posterUrl": "https://image.tmdb.org/t/p/w185/phiov0dn7LuXBXz57gx7phcXOku.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1340210",
       "letterboxdUrl": "https://letterboxd.com/search/Razzmatazz/",
       "providers": []
-    },
-    {
-      "id": 1857666,
-      "title": "Ron Funches: Eat Cookies & Die",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.713,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/4yhZwYICKXi0kb1rAnULsivrrwR.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1857666",
-      "letterboxdUrl": "https://letterboxd.com/search/Ron%20Funches%3A%20Eat%20Cookies%20%26%20Die/",
-      "providers": []
-    },
-    {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "Prime Video",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 6.554,
-      "voteCount": 230,
-      "popularity": 212.1767,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1137888",
-      "letterboxdUrl": "https://letterboxd.com/search/The%20Man%20with%20the%20Bag/",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ]
     },
     {
       "id": 1677118,
@@ -986,39 +919,15 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 6,
-      "voteCount": 4,
-      "popularity": 4.0525,
+      "voteAverage": 6.6,
+      "voteCount": 5,
+      "popularity": 3.9058,
       "posterUrl": "https://image.tmdb.org/t/p/w185/uzdFqMlymwy6j2xSdCyJNVFwL2E.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1677118",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Origin%20of%20Ultraman/",
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1771940,
-      "title": "Yes, Christmas",
-      "releaseDate": "2026-12-02",
-      "firstDigitalDate": "2026-12-02",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-02",
-          "note": "Streaming",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 5,
-      "voteCount": 1,
-      "popularity": 2.4084,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1771940",
-      "letterboxdUrl": "https://letterboxd.com/search/Yes%2C%20Christmas/",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads",
-        "Passionflix Amazon Channel"
       ]
     },
     {
@@ -1035,30 +944,10 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.4278,
+      "popularity": 0.3804,
       "posterUrl": "https://image.tmdb.org/t/p/w185/2e7POokAUpMkAasTmfXDdMOZZna.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1525760",
       "letterboxdUrl": "https://letterboxd.com/search/1-DAY%20ADULT/",
-      "providers": []
-    },
-    {
-      "id": 1748253,
-      "title": "Bridged",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.7398,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/fYoyw2Yr2YC3xXewYyTYpdNpCPC.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1748253",
-      "letterboxdUrl": "https://letterboxd.com/search/Bridged/",
       "providers": []
     },
     {
@@ -1073,9 +962,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.743,
-      "voteCount": 138,
-      "popularity": 13.0223,
+      "voteAverage": 6.842,
+      "voteCount": 142,
+      "popularity": 12.0458,
       "posterUrl": "https://image.tmdb.org/t/p/w185/uiMfhSn7Bu6GYoIuOUj1qb9Q9Pb.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1380417",
       "letterboxdUrl": "https://letterboxd.com/search/By%20Any%20Means/",
@@ -1087,30 +976,8 @@
       ]
     },
     {
-      "id": 1801852,
-      "title": "Fraggle Rock: A Holiday Gift",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "Apple TV",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 8.3,
-      "voteCount": 3,
-      "popularity": 14.2802,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1801852",
-      "letterboxdUrl": "https://letterboxd.com/search/Fraggle%20Rock%3A%20A%20Holiday%20Gift/",
-      "providers": [
-        "Apple TV"
-      ]
-    },
-    {
-      "id": 1818957,
-      "title": "Gianmarco Soresi: God Forbid",
+      "id": 1741320,
+      "title": "Eye to Eye",
       "releaseDate": "2026-12-03",
       "firstDigitalDate": "2026-12-03",
       "monthDigitalEvents": [
@@ -1120,16 +987,13 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 4.75,
-      "voteCount": 4,
-      "popularity": 2.8378,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1818957",
-      "letterboxdUrl": "https://letterboxd.com/search/Gianmarco%20Soresi%3A%20God%20Forbid/",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.1534,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/aiAufijj3UnTSbtLZJ4KkcGy2iK.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1741320",
+      "letterboxdUrl": "https://letterboxd.com/search/Eye%20to%20Eye/",
+      "providers": []
     },
     {
       "id": 1596248,
@@ -1143,9 +1007,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.625,
+      "voteAverage": 7.813,
       "voteCount": 16,
-      "popularity": 2.9754,
+      "popularity": 3.4361,
       "posterUrl": "https://image.tmdb.org/t/p/w185/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1596248",
       "letterboxdUrl": "https://letterboxd.com/search/If%20I%20Go%20Will%20They%20Miss%20Me/",
@@ -1154,92 +1018,6 @@
         "ALLBLK Apple TV channel",
         "ALLBLK Amazon channel "
       ]
-    },
-    {
-      "id": 1780359,
-      "title": "Jão: Tales from the Void",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "Netflix",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 9.5,
-      "voteCount": 2,
-      "popularity": 3.5498,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1780359",
-      "letterboxdUrl": "https://letterboxd.com/search/J%C3%A3o%3A%20Tales%20from%20the%20Void/",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1859982,
-      "title": "Klaxon",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.1594,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/2isNhrzuKk9RgaKS7JYiI8Amadd.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1859982",
-      "letterboxdUrl": "https://letterboxd.com/search/Klaxon/",
-      "providers": []
-    },
-    {
-      "id": 1591961,
-      "title": "My Crazy Feminist Girlfriend",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "Netflix",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 6.542,
-      "voteCount": 12,
-      "popularity": 22.8517,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1591961",
-      "letterboxdUrl": "https://letterboxd.com/search/My%20Crazy%20Feminist%20Girlfriend/",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1856495,
-      "title": "Next Semester",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.3177,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/vCdHaRUPIEaejYJh5NnP8w7viIk.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1856495",
-      "letterboxdUrl": "https://letterboxd.com/search/Next%20Semester/",
-      "providers": []
     },
     {
       "id": 1402181,
@@ -1253,9 +1031,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.7,
-      "voteCount": 32,
-      "popularity": 189.9074,
+      "voteAverage": 7.744,
+      "voteCount": 39,
+      "popularity": 168.1956,
       "posterUrl": "https://image.tmdb.org/t/p/w185/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1402181",
       "letterboxdUrl": "https://letterboxd.com/search/Scene/",
@@ -1276,9 +1054,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 5.6,
-      "voteCount": 11,
-      "popularity": 25.6338,
+      "voteAverage": 6.3,
+      "voteCount": 12,
+      "popularity": 24.232,
       "posterUrl": "https://image.tmdb.org/t/p/w185/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1616675",
       "letterboxdUrl": "https://letterboxd.com/search/Secrets/",
@@ -1301,35 +1079,11 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.6427,
+      "popularity": 1.543,
       "posterUrl": "https://image.tmdb.org/t/p/w185/uTJsqlCWkqdCr6h92K9SxuMW7cr.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1851847",
       "letterboxdUrl": "https://letterboxd.com/search/Strike%20Gold/",
       "providers": []
-    },
-    {
-      "id": 1768108,
-      "title": "The Christmas Ornament Library",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "Great American Pure Flix",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 6,
-      "voteCount": 2,
-      "popularity": 4.2484,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/n47ZghMcV2ZbKFt7LRNEMJuyJ5I.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1768108",
-      "letterboxdUrl": "https://letterboxd.com/search/The%20Christmas%20Ornament%20Library/",
-      "providers": [
-        "fuboTV",
-        "Pure Flix",
-        "Great American Pure Flix Amazon Channel"
-      ]
     },
     {
       "id": 1384216,
@@ -1343,9 +1097,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.179,
-      "voteCount": 1178,
-      "popularity": 41.9715,
+      "voteAverage": 7.151,
+      "voteCount": 1222,
+      "popularity": 40.4876,
       "posterUrl": "https://image.tmdb.org/t/p/w185/5O616X9vmRzQdB68PHzBewPittd.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1384216",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Dog%20Stars/",
@@ -1365,32 +1119,12 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 8,
-      "voteCount": 1,
-      "popularity": 2.6127,
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 2.2838,
       "posterUrl": "https://image.tmdb.org/t/p/w185/sjVZFosphZzsiTHjMaUM5aR9Lrt.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/869152",
       "letterboxdUrl": "https://letterboxd.com/search/Titans/",
-      "providers": []
-    },
-    {
-      "id": 1857584,
-      "title": "You're Fine",
-      "releaseDate": "2026-12-03",
-      "firstDigitalDate": "2026-12-03",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-03",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 0.2455,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/4ruPopNfikRyKfFvr70ZR4Lz631.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1857584",
-      "letterboxdUrl": "https://letterboxd.com/search/You're%20Fine/",
       "providers": []
     },
     {
@@ -1405,9 +1139,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 5.278,
-      "voteCount": 9,
-      "popularity": 11.054,
+      "voteAverage": 5.318,
+      "voteCount": 11,
+      "popularity": 9.8558,
       "posterUrl": "https://image.tmdb.org/t/p/w185/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1732479",
       "letterboxdUrl": "https://letterboxd.com/search/14TH/",
@@ -1428,9 +1162,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.9,
-      "voteCount": 271,
-      "popularity": 7.9004,
+      "voteAverage": 7.888,
+      "voteCount": 273,
+      "popularity": 7.9656,
       "posterUrl": "https://image.tmdb.org/t/p/w185/297x0HIqSCp19pN9wlduK9PONRv.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1165369",
       "letterboxdUrl": "https://letterboxd.com/search/De%20Gaulle%3A%20Libert%C3%A9/",
@@ -1448,9 +1182,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 5.944,
-      "voteCount": 144,
-      "popularity": 13.1399,
+      "voteAverage": 5.9,
+      "voteCount": 149,
+      "popularity": 13.3816,
       "posterUrl": "https://image.tmdb.org/t/p/w185/pR7SIX3AwqdoD96OI44oLG98e7g.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1288059",
       "letterboxdUrl": "https://letterboxd.com/search/I%20Want%20Your%20Sex/",
@@ -1471,9 +1205,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.33,
-      "voteCount": 100,
-      "popularity": 5.5205,
+      "voteAverage": 6.311,
+      "voteCount": 103,
+      "popularity": 5.664,
       "posterUrl": "https://image.tmdb.org/t/p/w185/l1JFNC1SdgyXVr7BaD5ehaYBvOC.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/445466",
       "letterboxdUrl": "https://letterboxd.com/search/Idiots/",
@@ -1481,7 +1215,8 @@
         "Philo",
         "AMC Plus Apple TV channel",
         "AMC+ Amazon Channel",
-        "AMC+ Roku Premium Channel"
+        "AMC+ Roku Premium Channel",
+        "AMC+"
       ]
     },
     {
@@ -1498,7 +1233,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.15,
+      "popularity": 0.1926,
       "posterUrl": "https://image.tmdb.org/t/p/w185/aImhyc24fDS2fjqyexGs09WRhqr.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1772193",
       "letterboxdUrl": "https://letterboxd.com/search/Into%20the%20Unknown/",
@@ -1518,7 +1253,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.8284,
+      "popularity": 0.6042,
       "posterUrl": "https://image.tmdb.org/t/p/w185/o0oiGzx04uMQNEQlpR0IgEYGuLT.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1629350",
       "letterboxdUrl": "https://letterboxd.com/search/Jack%20Johnson%3A%20SURFILMUSIC/",
@@ -1538,7 +1273,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2607,
+      "popularity": 0.1664,
       "posterUrl": "https://image.tmdb.org/t/p/w185/Ap1sqfPgwDkjIg9saQ7fpk2a5Jq.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1803297",
       "letterboxdUrl": "https://letterboxd.com/search/Mermaids/",
@@ -1556,9 +1291,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 5.6,
-      "voteCount": 10,
-      "popularity": 21.8862,
+      "voteAverage": 5.4,
+      "voteCount": 15,
+      "popularity": 24.9518,
       "posterUrl": "https://image.tmdb.org/t/p/w185/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1796104",
       "letterboxdUrl": "https://letterboxd.com/search/Omega/",
@@ -1576,9 +1311,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.532,
-      "voteCount": 298,
-      "popularity": 11.1285,
+      "voteAverage": 6.5,
+      "voteCount": 300,
+      "popularity": 12.092,
       "posterUrl": "https://image.tmdb.org/t/p/w185/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1433367",
       "letterboxdUrl": "https://letterboxd.com/search/One%20Night%20Only/",
@@ -1599,9 +1334,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.2,
-      "voteCount": 198,
-      "popularity": 23.6125,
+      "voteAverage": 7.206,
+      "voteCount": 204,
+      "popularity": 22.6223,
       "posterUrl": "https://image.tmdb.org/t/p/w185/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1503762",
       "letterboxdUrl": "https://letterboxd.com/search/Sense%20and%20Sensibility/",
@@ -1624,7 +1359,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.7045,
+      "popularity": 0.8141,
       "posterUrl": "https://image.tmdb.org/t/p/w185/rm7wspdwng42kUldeC3y4DA2iQw.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1517721",
       "letterboxdUrl": "https://letterboxd.com/search/Sink/",
@@ -1644,7 +1379,7 @@
       ],
       "voteAverage": 6.5,
       "voteCount": 2,
-      "popularity": 2.6289,
+      "popularity": 2.2963,
       "posterUrl": "https://image.tmdb.org/t/p/w185/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1532787",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Bend%20in%20the%20River/",
@@ -1667,7 +1402,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.9169,
+      "popularity": 1.0298,
       "posterUrl": "https://image.tmdb.org/t/p/w185/i9LwVgncdIhZt63ra3OznAoaVxi.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1784120",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Outsider%20-%20An%20H.P.%20Lovecraft%20Tale/",
@@ -1687,34 +1422,11 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.864,
+      "popularity": 0.9061,
       "posterUrl": "https://image.tmdb.org/t/p/w185/m68UAVD5yKYh1SHCePs5HrmiOaO.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1662183",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Second%20Life%20of%20Freddie%20Nole/",
       "providers": []
-    },
-    {
-      "id": 1629109,
-      "title": "Unholy Night",
-      "releaseDate": "2026-12-04",
-      "firstDigitalDate": "2026-12-04",
-      "monthDigitalEvents": [
-        {
-          "date": "2026-12-04",
-          "note": "",
-          "kind": "first_digital"
-        }
-      ],
-      "voteAverage": 5.667,
-      "voteCount": 6,
-      "popularity": 9.1393,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/1629109",
-      "letterboxdUrl": "https://letterboxd.com/search/Unholy%20Night/",
-      "providers": [
-        "Philo",
-        "Shudder"
-      ]
     },
     {
       "id": 1755859,
@@ -1735,10 +1447,30 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2525,
+      "popularity": 0.1619,
       "posterUrl": "https://image.tmdb.org/t/p/w185/dwPljy6OB2t0z6Ysv7Robyfqhmp.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1755859",
       "letterboxdUrl": "https://letterboxd.com/search/Rainbow%20Dash%20Presents%3A%20The%20Big%20Little%20Pony%20Hippo%20Film/",
+      "providers": []
+    },
+    {
+      "id": 1664824,
+      "title": "Somebody Pick Up The Phone Already",
+      "releaseDate": "2026-12-05",
+      "firstDigitalDate": "2026-12-05",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-05",
+          "note": "H.P. Lovecraft Film Festival",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.3514,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/y8rxTCHZqYurlgAa2GKcQ6lo3J8.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1664824",
+      "letterboxdUrl": "https://letterboxd.com/search/Somebody%20Pick%20Up%20The%20Phone%20Already/",
       "providers": []
     },
     {
@@ -1755,11 +1487,12 @@
       ],
       "voteAverage": 6.237,
       "voteCount": 501,
-      "popularity": 5.3115,
+      "popularity": 6.1235,
       "posterUrl": "https://image.tmdb.org/t/p/w185/epGF8vv3caKLm6X8PKbD5xirFLa.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1013601",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Alto%20Knights/",
       "providers": [
+        "Hulu",
         "HBO Max Amazon Channel",
         "Cinemax Amazon Channel",
         "HBO Max",
@@ -1778,13 +1511,15 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.204,
-      "voteCount": 243,
-      "popularity": 3.5268,
+      "voteAverage": 7.202,
+      "voteCount": 247,
+      "popularity": 4.0968,
       "posterUrl": "https://image.tmdb.org/t/p/w185/haS6bnqDqZoi5sYcCPJWaj2yMbB.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1122099",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Ballad%20of%20Wallis%20Island/",
-      "providers": []
+      "providers": [
+        "Hulu"
+      ]
     },
     {
       "id": 1560520,
@@ -1798,13 +1533,16 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 9.074,
-      "voteCount": 521,
-      "popularity": 19.6211,
+      "voteAverage": 9.1,
+      "voteCount": 527,
+      "popularity": 22.0279,
       "posterUrl": "https://image.tmdb.org/t/p/w185/360qdtu2hLnqMu8SVHMywn420w1.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1560520",
       "letterboxdUrl": "https://letterboxd.com/search/Batman%3A%20Knightfall%20Part%201%3A%20Knightfall/",
-      "providers": []
+      "providers": [
+        "HBO Max Amazon Channel",
+        "HBO Max"
+      ]
     },
     {
       "id": 857800,
@@ -1820,11 +1558,14 @@
       ],
       "voteAverage": 7.4,
       "voteCount": 156,
-      "popularity": 2.3,
+      "popularity": 2.3272,
       "posterUrl": "https://image.tmdb.org/t/p/w185/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/857800",
       "letterboxdUrl": "https://letterboxd.com/search/Becoming%20Led%20Zeppelin/",
-      "providers": []
+      "providers": [
+        "Netflix",
+        "Hulu"
+      ]
     },
     {
       "id": 1515899,
@@ -1838,16 +1579,36 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 8.5,
+      "voteAverage": 8.397,
       "voteCount": 92,
-      "popularity": 4.2567,
+      "popularity": 4.6808,
       "posterUrl": "https://image.tmdb.org/t/p/w185/zfFvltKHntGBupFuubx3r61v48e.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1515899",
       "letterboxdUrl": "https://letterboxd.com/search/Billie%20Eilish%20-%20Hit%20Me%20Hard%20and%20Soft%3A%20The%20Tour%20(Live%20in%203D)/",
       "providers": [
-        "Paramount Plus Premium",
-        "Paramount Plus Essential"
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
       ]
+    },
+    {
+      "id": 1435185,
+      "title": "Kobe!",
+      "releaseDate": "2026-12-07",
+      "firstDigitalDate": "2026-12-07",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-07",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.2422,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/gTWdGTsWdiPqb30zVxpjxwVdQ4U.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1435185",
+      "letterboxdUrl": "https://letterboxd.com/search/Kobe!/",
+      "providers": []
     },
     {
       "id": 1304313,
@@ -1861,15 +1622,17 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.8,
-      "voteCount": 2912,
-      "popularity": 17.2309,
+      "voteAverage": 7.781,
+      "voteCount": 2917,
+      "popularity": 15.2707,
       "posterUrl": "https://image.tmdb.org/t/p/w185/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1304313",
       "letterboxdUrl": "https://letterboxd.com/search/Lee%20Cronin's%20The%20Mummy/",
       "providers": [
+        "Amazon Prime Video",
         "HBO Max Amazon Channel",
-        "HBO Max"
+        "HBO Max",
+        "Amazon Prime Video with Ads"
       ]
     },
     {
@@ -1884,12 +1647,32 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.969,
-      "voteCount": 163,
-      "popularity": 7.8135,
+      "voteAverage": 8.1,
+      "voteCount": 183,
+      "popularity": 16.6379,
       "posterUrl": "https://image.tmdb.org/t/p/w185/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1755291",
       "letterboxdUrl": "https://letterboxd.com/search/NAZA/",
+      "providers": []
+    },
+    {
+      "id": 1866654,
+      "title": "Nobody Needs to Know",
+      "releaseDate": "2026-12-07",
+      "firstDigitalDate": "2026-07-24",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-07",
+          "note": "Youtube",
+          "kind": "streaming_drop"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0.0645,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/uW1NA9fnVZuzEHb28Pgip8B1hyp.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1866654",
+      "letterboxdUrl": "https://letterboxd.com/search/Nobody%20Needs%20to%20Know/",
       "providers": []
     },
     {
@@ -1904,16 +1687,38 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.668,
-      "voteCount": 2090,
-      "popularity": 19.7573,
+      "voteAverage": 7.664,
+      "voteCount": 2097,
+      "popularity": 21.0279,
       "posterUrl": "https://image.tmdb.org/t/p/w185/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1290821",
       "letterboxdUrl": "https://letterboxd.com/search/Shelter/",
       "providers": [
+        "Amazon Prime Video",
         "Starz Amazon Channel",
+        "Amazon Prime Video with Ads",
         "Starz Apple TV channel"
       ]
+    },
+    {
+      "id": 1873371,
+      "title": "Chris Tcholakian Spends 24 Hours as a Twitch Streamer",
+      "releaseDate": "2026-12-08",
+      "firstDigitalDate": "2026-12-08",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-08",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 0,
+      "posterUrl": "",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1873371",
+      "letterboxdUrl": "https://letterboxd.com/search/Chris%20Tcholakian%20Spends%2024%20Hours%20as%20a%20Twitch%20Streamer/",
+      "providers": []
     },
     {
       "id": 1400940,
@@ -1927,9 +1732,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.611,
-      "voteCount": 741,
-      "popularity": 236.1507,
+      "voteAverage": 7.7,
+      "voteCount": 891,
+      "popularity": 237.1025,
       "posterUrl": "https://image.tmdb.org/t/p/w185/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1400940",
       "letterboxdUrl": "https://letterboxd.com/search/Clayface/",
@@ -1949,10 +1754,32 @@
       ],
       "voteAverage": 8.3,
       "voteCount": 14,
-      "popularity": 12.8971,
+      "popularity": 25.9815,
       "posterUrl": "https://image.tmdb.org/t/p/w185/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1697911",
       "letterboxdUrl": "https://letterboxd.com/search/Drummer%20Boy/",
+      "providers": [
+        "Angel Studios"
+      ]
+    },
+    {
+      "id": 1437511,
+      "title": "How to Rob a Bank",
+      "releaseDate": "2026-12-08",
+      "firstDigitalDate": "2026-12-08",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-08",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 6.386,
+      "voteCount": 132,
+      "popularity": 122.9274,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1437511",
+      "letterboxdUrl": "https://letterboxd.com/search/How%20to%20Rob%20a%20Bank/",
       "providers": []
     },
     {
@@ -1967,9 +1794,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 6.3,
-      "voteCount": 38,
-      "popularity": 14.7779,
+      "voteAverage": 6.008,
+      "voteCount": 64,
+      "popularity": 62.2627,
       "posterUrl": "https://image.tmdb.org/t/p/w185/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/858035",
       "letterboxdUrl": "https://letterboxd.com/search/Klara%20and%20the%20Sun/",
@@ -1987,9 +1814,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 6.333,
-      "voteCount": 3,
-      "popularity": 1.0701,
+      "voteAverage": 6.25,
+      "voteCount": 4,
+      "popularity": 0.9119,
       "posterUrl": "https://image.tmdb.org/t/p/w185/shJB0w3AgNBIvZw6uffu2EdnqLN.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1297474",
       "letterboxdUrl": "https://letterboxd.com/search/Lunar%20Sway/",
@@ -2010,13 +1837,16 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 0,
-      "voteCount": 0,
-      "popularity": 2.9036,
+      "voteAverage": 7.5,
+      "voteCount": 2,
+      "popularity": 7.849,
       "posterUrl": "https://image.tmdb.org/t/p/w185/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1601652",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Baddest%20Speechwriter%20of%20All/",
-      "providers": []
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
     },
     {
       "id": 791523,
@@ -2030,9 +1860,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 8.449,
-      "voteCount": 355,
-      "popularity": 44.9205,
+      "voteAverage": 8.327,
+      "voteCount": 388,
+      "popularity": 106.7207,
       "posterUrl": "https://image.tmdb.org/t/p/w185/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/791523",
       "letterboxdUrl": "https://letterboxd.com/search/Wildwood/",
@@ -2050,9 +1880,9 @@
           "kind": "followup_digital"
         }
       ],
-      "voteAverage": 6.578,
-      "voteCount": 115,
-      "popularity": 13.4522,
+      "voteAverage": 6.556,
+      "voteCount": 116,
+      "popularity": 12.4406,
       "posterUrl": "https://image.tmdb.org/t/p/w185/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1437396",
       "letterboxdUrl": "https://letterboxd.com/search/Your%20Mother%20Your%20Mother%20Your%20Mother/",
@@ -2072,7 +1902,7 @@
       ],
       "voteAverage": 5,
       "voteCount": 3,
-      "popularity": 1.2895,
+      "popularity": 1.2796,
       "posterUrl": "https://image.tmdb.org/t/p/w185/yzvKrIFvHQwUuibOoHX9xSx0JQ3.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1500908",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Vile/",
@@ -2092,7 +1922,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.3288,
+      "popularity": 0.3696,
       "posterUrl": "https://image.tmdb.org/t/p/w185/cjMPn7PkiPwYP1eeB8DKeVF3O4b.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1852438",
       "letterboxdUrl": "https://letterboxd.com/search/Catching%20the%20Beetlejorse/",
@@ -2110,9 +1940,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.143,
-      "voteCount": 42,
-      "popularity": 3.8716,
+      "voteAverage": 7.3,
+      "voteCount": 41,
+      "popularity": 3.7788,
       "posterUrl": "https://image.tmdb.org/t/p/w185/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/947502",
       "letterboxdUrl": "https://letterboxd.com/search/In%20Waves/",
@@ -2132,7 +1962,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 2.9228,
+      "popularity": 2.6854,
       "posterUrl": "https://image.tmdb.org/t/p/w185/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1158642",
       "letterboxdUrl": "https://letterboxd.com/search/Jean-Michel%20Basquiat/",
@@ -2152,7 +1982,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.3415,
+      "popularity": 0.2655,
       "posterUrl": "https://image.tmdb.org/t/p/w185/pirpicFbO87Y2gIJtIRtHSUzNig.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1741953",
       "letterboxdUrl": "https://letterboxd.com/search/Path%20of%20Titans%204%20-%20DUCK%20DYNASTY/",
@@ -2170,9 +2000,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.1,
-      "voteCount": 434,
-      "popularity": 20.7556,
+      "voteAverage": 7.158,
+      "voteCount": 436,
+      "popularity": 17.7484,
       "posterUrl": "https://image.tmdb.org/t/p/w185/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1302904",
       "letterboxdUrl": "https://letterboxd.com/search/Practical%20Magic%202/",
@@ -2192,7 +2022,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 1.0507,
+      "popularity": 1.1465,
       "posterUrl": "https://image.tmdb.org/t/p/w185/xe43Kvbi10VSMeOgqblZfldTqA7.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1015887",
       "letterboxdUrl": "https://letterboxd.com/search/Red%20Snow/",
@@ -2212,7 +2042,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.4932,
+      "popularity": 0.4462,
       "posterUrl": "https://image.tmdb.org/t/p/w185/AwkkDjzyivcKx998ej0944i0hFx.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1501953",
       "letterboxdUrl": "https://letterboxd.com/search/Marrow/",
@@ -2232,11 +2062,34 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 1.496,
+      "popularity": 1.3539,
       "posterUrl": "https://image.tmdb.org/t/p/w185/dm3eA2TS4RkUpgtiQlBgzvo7XOi.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1629043",
       "letterboxdUrl": "https://letterboxd.com/search/Phoenix%20Jones%3A%20The%20Rise%20and%20Fall%20of%20a%20Real%20Life%20Superhero/",
       "providers": []
+    },
+    {
+      "id": 1397485,
+      "title": "Girls Like Girls",
+      "releaseDate": "2026-12-14",
+      "firstDigitalDate": "2026-07-07",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-14",
+          "note": "Netflix",
+          "kind": "streaming_drop"
+        }
+      ],
+      "voteAverage": 7.5,
+      "voteCount": 102,
+      "popularity": 7.672,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1397485",
+      "letterboxdUrl": "https://letterboxd.com/search/Girls%20Like%20Girls/",
+      "providers": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
+      ]
     },
     {
       "id": 1010755,
@@ -2250,18 +2103,15 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 5.944,
+      "voteAverage": 5.9,
       "voteCount": 360,
-      "popularity": 6.1041,
+      "popularity": 6.2738,
       "posterUrl": "https://image.tmdb.org/t/p/w185/dWi4D1rUX1Pg4MaafpwwssqJ9lv.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1010755",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Strangers%3A%20Chapter%203/",
       "providers": [
-        "Philo",
         "Starz Amazon Channel",
-        "Starz",
-        "Starz Apple TV channel",
-        "Starz Roku Premium Channel"
+        "Starz Apple TV channel"
       ]
     },
     {
@@ -2278,7 +2128,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2533,
+      "popularity": 0.2822,
       "posterUrl": "https://image.tmdb.org/t/p/w185/wL3tMqmOSa0EGrovtubGcD8AM4t.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1405753",
       "letterboxdUrl": "https://letterboxd.com/search/American%20Theater/",
@@ -2298,7 +2148,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.1777,
+      "popularity": 0.338,
       "posterUrl": "https://image.tmdb.org/t/p/w185/8kerlNywVpDVBqYLIVQAhIyU2EP.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1376085",
       "letterboxdUrl": "https://letterboxd.com/search/Entre%20las%20v%C3%ADas%3A%20La%20historia%20del%20tren%20en%20Puerto%20Rico/",
@@ -2316,9 +2166,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 8.2,
-      "voteCount": 126,
-      "popularity": 29.7062,
+      "voteAverage": 8.269,
+      "voteCount": 130,
+      "popularity": 27.7339,
       "posterUrl": "https://image.tmdb.org/t/p/w185/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1286656",
       "letterboxdUrl": "https://letterboxd.com/search/I%20Play%20Rocky/",
@@ -2338,10 +2188,30 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.2987,
+      "popularity": 0.4921,
       "posterUrl": "https://image.tmdb.org/t/p/w185/mVSp6B2w60LSRbRSEVVoPOT5v7l.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1731343",
       "letterboxdUrl": "https://letterboxd.com/search/Namaslay/",
+      "providers": []
+    },
+    {
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "releaseDate": "2026-12-15",
+      "firstDigitalDate": "2026-12-15",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-15",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 7,
+      "voteCount": 79,
+      "popularity": 15.8069,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1381273",
+      "letterboxdUrl": "https://letterboxd.com/search/Paper%20Tiger/",
       "providers": []
     },
     {
@@ -2356,12 +2226,32 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 6,
-      "voteCount": 8,
-      "popularity": 10.2372,
+      "voteAverage": 6.389,
+      "voteCount": 9,
+      "popularity": 9.0143,
       "posterUrl": "https://image.tmdb.org/t/p/w185/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1379486",
       "letterboxdUrl": "https://letterboxd.com/search/Victorian%20Psycho/",
+      "providers": []
+    },
+    {
+      "id": 1760638,
+      "title": "You Can't Leave",
+      "releaseDate": "2026-12-15",
+      "firstDigitalDate": "2026-12-15",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-15",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 10,
+      "voteCount": 1,
+      "popularity": 2.7008,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/n8X4geolvhtAdcQ4mg8LnLv7gAE.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1760638",
+      "letterboxdUrl": "https://letterboxd.com/search/You%20Can't%20Leave/",
       "providers": []
     },
     {
@@ -2376,9 +2266,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.2,
-      "voteCount": 1474,
-      "popularity": 18.583,
+      "voteAverage": 6.198,
+      "voteCount": 1478,
+      "popularity": 18.9862,
       "posterUrl": "https://image.tmdb.org/t/p/w185/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1159559",
       "letterboxdUrl": "https://letterboxd.com/search/Scream%207/",
@@ -2401,7 +2291,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.0797,
+      "popularity": 0.1952,
       "posterUrl": "https://image.tmdb.org/t/p/w185/v3o02TchvmDwTbU6EiDoJAoLD1X.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1799456",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Interview/",
@@ -2419,9 +2309,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 5.688,
-      "voteCount": 8,
-      "popularity": 5.4906,
+      "voteAverage": 5.929,
+      "voteCount": 7,
+      "popularity": 6.4683,
       "posterUrl": "https://image.tmdb.org/t/p/w185/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1403676",
       "letterboxdUrl": "https://letterboxd.com/search/April%20X/",
@@ -2441,10 +2331,30 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.3703,
+      "popularity": 0.5119,
       "posterUrl": "https://image.tmdb.org/t/p/w185/5gTW5StxGGpF7ka68ihE1pq5Db9.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1698595",
       "letterboxdUrl": "https://letterboxd.com/search/Carnal%20Inferno/",
+      "providers": []
+    },
+    {
+      "id": 1204680,
+      "title": "Coyote vs. Acme",
+      "releaseDate": "2026-12-18",
+      "firstDigitalDate": "2026-09-29",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-18",
+          "note": "Paramount+",
+          "kind": "streaming_drop"
+        }
+      ],
+      "voteAverage": 8.1,
+      "voteCount": 1664,
+      "popularity": 32.0046,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1204680",
+      "letterboxdUrl": "https://letterboxd.com/search/Coyote%20vs.%20Acme/",
       "providers": []
     },
     {
@@ -2459,9 +2369,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 6.167,
-      "voteCount": 6,
-      "popularity": 6.0958,
+      "voteAverage": 6.8,
+      "voteCount": 5,
+      "popularity": 5.164,
       "posterUrl": "https://image.tmdb.org/t/p/w185/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1481529",
       "letterboxdUrl": "https://letterboxd.com/search/Frostbite/",
@@ -2479,9 +2389,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.4,
+      "voteAverage": 6.37,
       "voteCount": 142,
-      "popularity": 6.0462,
+      "popularity": 5.7001,
       "posterUrl": "https://image.tmdb.org/t/p/w185/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1227877",
       "letterboxdUrl": "https://letterboxd.com/search/I%20Love%20Boosters/",
@@ -2501,7 +2411,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.322,
+      "popularity": 0.4024,
       "posterUrl": "https://image.tmdb.org/t/p/w185/qL3a6ALWKMglavdJKgRhAXI7AQG.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1462276",
       "letterboxdUrl": "https://letterboxd.com/search/Isaiah%E2%80%99s%20Phone/",
@@ -2519,32 +2429,32 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.554,
+      "voteAverage": 6.375,
       "voteCount": 28,
-      "popularity": 3.3803,
+      "popularity": 3.9111,
       "posterUrl": "https://image.tmdb.org/t/p/w185/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1432474",
       "letterboxdUrl": "https://letterboxd.com/search/Nimrods/",
       "providers": []
     },
     {
-      "id": 940009,
-      "title": "Ray Gunn",
+      "id": 1614487,
+      "title": "The Alice Paradox",
       "releaseDate": "2026-12-18",
       "firstDigitalDate": "2026-12-18",
       "monthDigitalEvents": [
         {
           "date": "2026-12-18",
-          "note": "Netflix",
+          "note": "",
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 9.2,
-      "voteCount": 8,
-      "popularity": 46.1754,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "tmdbUrl": "https://www.themoviedb.org/movie/940009",
-      "letterboxdUrl": "https://letterboxd.com/search/Ray%20Gunn/",
+      "voteAverage": 0,
+      "voteCount": 0,
+      "popularity": 1.4443,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/cJKvYY6AyKkfz1BxA9xtqBPUQWx.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1614487",
+      "letterboxdUrl": "https://letterboxd.com/search/The%20Alice%20Paradox/",
       "providers": []
     },
     {
@@ -2559,9 +2469,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.886,
-      "voteCount": 57,
-      "popularity": 3.3169,
+      "voteAverage": 7.955,
+      "voteCount": 56,
+      "popularity": 2.9967,
       "posterUrl": "https://image.tmdb.org/t/p/w185/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1405769",
       "letterboxdUrl": "https://letterboxd.com/search/I%20Can%20Only%20Imagine%202/",
@@ -2585,9 +2495,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.225,
-      "voteCount": 1034,
-      "popularity": 9.0169,
+      "voteAverage": 7.224,
+      "voteCount": 1038,
+      "popularity": 8.5656,
       "posterUrl": "https://image.tmdb.org/t/p/w185/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1368314",
       "letterboxdUrl": "https://letterboxd.com/search/Passenger/",
@@ -2612,7 +2522,7 @@
       ],
       "voteAverage": 5,
       "voteCount": 1,
-      "popularity": 0.8003,
+      "popularity": 0.8792,
       "posterUrl": "https://image.tmdb.org/t/p/w185/suAHKP6kxUH4TGdu16SMP1w81JS.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1560615",
       "letterboxdUrl": "https://letterboxd.com/search/Jump%20Scare/",
@@ -2630,9 +2540,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 5.749,
-      "voteCount": 193,
-      "popularity": 11.7682,
+      "voteAverage": 5.77,
+      "voteCount": 198,
+      "popularity": 10.8341,
       "posterUrl": "https://image.tmdb.org/t/p/w185/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1284046",
       "letterboxdUrl": "https://letterboxd.com/search/Onslaught/",
@@ -2652,7 +2562,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.3456,
+      "popularity": 0.4481,
       "posterUrl": "https://image.tmdb.org/t/p/w185/qWDe23ws4Q0JEbiJzYnB0BXjTzo.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1816197",
       "letterboxdUrl": "https://letterboxd.com/search/Shrimp%20Toast/",
@@ -2670,9 +2580,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.267,
-      "voteCount": 45,
-      "popularity": 28.1452,
+      "voteAverage": 7.326,
+      "voteCount": 46,
+      "popularity": 26.5634,
       "posterUrl": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1117898",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Cat%20in%20the%20Hat/",
@@ -2691,11 +2601,31 @@
         }
       ],
       "voteAverage": 7.8,
-      "voteCount": 47,
-      "popularity": 42.5808,
+      "voteCount": 48,
+      "popularity": 34.1906,
       "posterUrl": "https://image.tmdb.org/t/p/w185/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1457866",
       "letterboxdUrl": "https://letterboxd.com/search/THE%20FURTHER%20MIS-ADVENTURES%20OF%20CLIFF%20BOOTH/",
+      "providers": []
+    },
+    {
+      "id": 1263337,
+      "title": "Heart of the Beast",
+      "releaseDate": "2026-12-24",
+      "firstDigitalDate": "2026-11-10",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-24",
+          "note": "Paramount+",
+          "kind": "streaming_drop"
+        }
+      ],
+      "voteAverage": 7.919,
+      "voteCount": 1480,
+      "popularity": 68.516,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1263337",
+      "letterboxdUrl": "https://letterboxd.com/search/Heart%20of%20the%20Beast/",
       "providers": []
     },
     {
@@ -2711,8 +2641,8 @@
         }
       ],
       "voteAverage": 6.6,
-      "voteCount": 75,
-      "popularity": 7.0218,
+      "voteCount": 74,
+      "popularity": 6.1178,
       "posterUrl": "https://image.tmdb.org/t/p/w185/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1341138",
       "letterboxdUrl": "https://letterboxd.com/search/Spa%20Weekend/",
@@ -2732,7 +2662,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 1.0958,
+      "popularity": 0.8416,
       "posterUrl": "https://image.tmdb.org/t/p/w185/iGrSieRRsqjkKzIgXELba1MikWv.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1517753",
       "letterboxdUrl": "https://letterboxd.com/search/Split%20Rock/",
@@ -2750,9 +2680,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 5.717,
-      "voteCount": 122,
-      "popularity": 5.6969,
+      "voteAverage": 5.724,
+      "voteCount": 123,
+      "popularity": 5.9338,
       "posterUrl": "https://image.tmdb.org/t/p/w185/nSlKzxvXWOeDC9qZiwkhGuTAKkq.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1450527",
       "letterboxdUrl": "https://letterboxd.com/search/Forbidden%20Fruits/",
@@ -2777,9 +2707,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 6.627,
+      "voteAverage": 6.633,
       "voteCount": 154,
-      "popularity": 8.2321,
+      "popularity": 7.1498,
       "posterUrl": "https://image.tmdb.org/t/p/w185/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1124142",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Rivals%20of%20Amziah%20King/",
@@ -2797,9 +2727,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 5.603,
-      "voteCount": 516,
-      "popularity": 4.2993,
+      "voteAverage": 5.605,
+      "voteCount": 517,
+      "popularity": 5.838,
       "posterUrl": "https://image.tmdb.org/t/p/w185/n0WS2TsNcS6dtaZKzxipyO7LuCJ.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1244944",
       "letterboxdUrl": "https://letterboxd.com/search/The%20Woman%20in%20the%20Yard/",
@@ -2824,8 +2754,8 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.7195,
-      "posterUrl": "https://image.tmdb.org/t/p/w185/sg4jiHXsPFwHhT246BghrfyymXR.jpg",
+      "popularity": 0.8968,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/pHCg0CXOtw6VUgvh4z0eXWm0lN7.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1766439",
       "letterboxdUrl": "https://letterboxd.com/search/Dolphins%3A%20My%20Close%20Encounters/",
       "providers": []
@@ -2842,9 +2772,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 7.701,
-      "voteCount": 2848,
-      "popularity": 20.6988,
+      "voteAverage": 7.696,
+      "voteCount": 2854,
+      "popularity": 19.2216,
       "posterUrl": "https://image.tmdb.org/t/p/w185/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/931285",
       "letterboxdUrl": "https://letterboxd.com/search/Mortal%20Kombat%20II/",
@@ -2852,6 +2782,26 @@
         "HBO Max Amazon Channel",
         "HBO Max"
       ]
+    },
+    {
+      "id": 1497128,
+      "title": "Blockhead",
+      "releaseDate": "2026-12-29",
+      "firstDigitalDate": "2026-12-29",
+      "monthDigitalEvents": [
+        {
+          "date": "2026-12-29",
+          "note": "",
+          "kind": "first_digital"
+        }
+      ],
+      "voteAverage": 6.7,
+      "voteCount": 3,
+      "popularity": 0.9525,
+      "posterUrl": "https://image.tmdb.org/t/p/w185/8iLtITwcKNrZ3CiVqw2A0JZIYdF.jpg",
+      "tmdbUrl": "https://www.themoviedb.org/movie/1497128",
+      "letterboxdUrl": "https://letterboxd.com/search/Blockhead/",
+      "providers": []
     },
     {
       "id": 1248832,
@@ -2865,9 +2815,9 @@
           "kind": "first_digital"
         }
       ],
-      "voteAverage": 7.47,
-      "voteCount": 550,
-      "popularity": 24.1094,
+      "voteAverage": 7.461,
+      "voteCount": 555,
+      "popularity": 27.1122,
       "posterUrl": "https://image.tmdb.org/t/p/w185/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1248832",
       "letterboxdUrl": "https://letterboxd.com/search/Digger/",
@@ -2885,9 +2835,9 @@
           "kind": "streaming_drop"
         }
       ],
-      "voteAverage": 8.436,
-      "voteCount": 7408,
-      "popularity": 237.8799,
+      "voteAverage": 8.432,
+      "voteCount": 7490,
+      "popularity": 217.2887,
       "posterUrl": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/969681",
       "letterboxdUrl": "https://letterboxd.com/search/Spider-Man%3A%20Brand%20New%20Day/",
@@ -2907,7 +2857,7 @@
       ],
       "voteAverage": 0,
       "voteCount": 0,
-      "popularity": 0.1516,
+      "popularity": 0.2499,
       "posterUrl": "https://image.tmdb.org/t/p/w185/uvzQLdrIOtlcMve80LdfFdqFazF.jpg",
       "tmdbUrl": "https://www.themoviedb.org/movie/1780420",
       "letterboxdUrl": "https://letterboxd.com/search/Drury%20Lane/",
@@ -2932,7 +2882,7 @@
           ],
           "voteAverage": 7.8,
           "voteCount": 4,
-          "popularity": 3.5246,
+          "popularity": 2.3007,
           "posterUrl": "https://image.tmdb.org/t/p/w185/r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1567975",
           "letterboxdUrl": "https://letterboxd.com/search/an%20open%20field/",
@@ -2955,7 +2905,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.228,
+          "popularity": 0.307,
           "posterUrl": "https://image.tmdb.org/t/p/w185/aBsyCVYp6sucCqWrWMCdQvavhgx.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1628114",
           "letterboxdUrl": "https://letterboxd.com/search/Bird%20World/",
@@ -2973,9 +2923,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 4,
-          "voteCount": 10,
-          "popularity": 8.6146,
+          "voteAverage": 4.333,
+          "voteCount": 9,
+          "popularity": 6.7615,
           "posterUrl": "https://image.tmdb.org/t/p/w185/oVxkhheRVWSacimUZBuMemQX85E.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/939541",
           "letterboxdUrl": "https://letterboxd.com/search/Christmas%20at%20the%20Kringles/",
@@ -2995,7 +2945,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2039,
+          "popularity": 0.2189,
           "posterUrl": "https://image.tmdb.org/t/p/w185/xXH7dOwFcJO8HS8cTPQgRb2AzO4.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1678554",
           "letterboxdUrl": "https://letterboxd.com/search/Christmas%20Spirit/",
@@ -3015,7 +2965,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.9493,
+          "popularity": 0.8239,
           "posterUrl": "https://image.tmdb.org/t/p/w185/hjDTeZ4DyrFWVVRrVaiPVWrqKZa.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1858589",
           "letterboxdUrl": "https://letterboxd.com/search/Class%20Photo/",
@@ -3036,9 +2986,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.347,
-          "voteCount": 414,
-          "popularity": 7.3278,
+          "voteAverage": 7.346,
+          "voteCount": 415,
+          "popularity": 7.1682,
           "posterUrl": "https://image.tmdb.org/t/p/w185/89wNiexZdvLQ41OQWIsQy4O6jAQ.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/774370",
           "letterboxdUrl": "https://letterboxd.com/search/Dog%20Man/",
@@ -3059,9 +3009,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 5.167,
+          "voteAverage": 5.5,
           "voteCount": 6,
-          "popularity": 2.8925,
+          "popularity": 2.9216,
           "posterUrl": "https://image.tmdb.org/t/p/w185/2ecp59fHPF5Uq6vRQ6CJtyx4iAp.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1443151",
           "letterboxdUrl": "https://letterboxd.com/search/Double%20Trouble/",
@@ -3084,7 +3034,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2775,
+          "popularity": 0.1718,
           "posterUrl": "https://image.tmdb.org/t/p/w185/eXCEclQhGBDIrQckx4i1lMk9k80.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1857193",
           "letterboxdUrl": "https://letterboxd.com/search/Footfall/",
@@ -3098,13 +3048,13 @@
           "monthDigitalEvents": [
             {
               "date": "2026-12-01",
-              "note": "",
+              "note": "US streaming premiere as Watch Me",
               "kind": "first_digital"
             }
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.6072,
+          "popularity": 0.7113,
           "posterUrl": "https://image.tmdb.org/t/p/w185/5duadjRUPyXzHiVzd0YV89koNnx.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1363043",
           "letterboxdUrl": "https://letterboxd.com/search/ForeFans/",
@@ -3124,7 +3074,7 @@
           ],
           "voteAverage": 10,
           "voteCount": 1,
-          "popularity": 2.0933,
+          "popularity": 2.1067,
           "posterUrl": "https://image.tmdb.org/t/p/w185/b76W8HKf1dOUBXNjlTHBgY5eSce.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1568267",
           "letterboxdUrl": "https://letterboxd.com/search/God%20with%20Us/",
@@ -3144,7 +3094,7 @@
           ],
           "voteAverage": 8,
           "voteCount": 1,
-          "popularity": 1.0684,
+          "popularity": 0.9465,
           "posterUrl": "https://image.tmdb.org/t/p/w185/mE9pd1tHBh9oLDGdqa211US8NA0.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1841488",
           "letterboxdUrl": "https://letterboxd.com/search/Heal%20with%20The%20Princess%20of%20Wales/",
@@ -3152,6 +3102,26 @@
             "Peacock Premium",
             "Peacock Premium Plus"
           ]
+        },
+        {
+          "id": 1866581,
+          "title": "Hillsborough Road",
+          "releaseDate": "2026-12-01",
+          "firstDigitalDate": "2026-12-01",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-01",
+              "note": "Bloodstream TV Premiere",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.7735,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/wIBXFEBoeWt6B5FzHF4VSt6SA3h.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1866581",
+          "letterboxdUrl": "https://letterboxd.com/search/Hillsborough%20Road/",
+          "providers": []
         },
         {
           "id": 1863144,
@@ -3167,11 +3137,13 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.1164,
+          "popularity": 2.5808,
           "posterUrl": "https://image.tmdb.org/t/p/w185/fqa1cvsxgY950snlJJskoyuiOB.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1863144",
           "letterboxdUrl": "https://letterboxd.com/search/Hollywoods/",
-          "providers": []
+          "providers": [
+            "Bloodstream"
+          ]
         },
         {
           "id": 1540678,
@@ -3187,10 +3159,30 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 1.5336,
+          "popularity": 1.5814,
           "posterUrl": "https://image.tmdb.org/t/p/w185/9zEKSV7fc1yVOwgN9UlDk0RlYwo.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1540678",
           "letterboxdUrl": "https://letterboxd.com/search/How%20to%20Kill%20Your%20Family%20On%20Christmas/",
+          "providers": []
+        },
+        {
+          "id": 1780163,
+          "title": "I'm Chris Hansen",
+          "releaseDate": "2026-12-01",
+          "firstDigitalDate": "2026-12-01",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-01",
+              "note": "TruBlu",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.7361,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/iKehD0pp1TGIQPGNisE9jGO3uaT.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1780163",
+          "letterboxdUrl": "https://letterboxd.com/search/I'm%20Chris%20Hansen/",
           "providers": []
         },
         {
@@ -3207,7 +3199,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 1.8563,
+          "popularity": 1.3778,
           "posterUrl": "https://image.tmdb.org/t/p/w185/3nx8JV4jITiBirlwVAPa3P42f4D.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1771850",
           "letterboxdUrl": "https://letterboxd.com/search/Ice%20Bros/",
@@ -3227,7 +3219,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.9046,
+          "popularity": 1.2329,
           "posterUrl": "https://image.tmdb.org/t/p/w185/pwLQA4dir1QY3RzPOWb89yXsWNv.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1219507",
           "letterboxdUrl": "https://letterboxd.com/search/In%20Transit/",
@@ -3237,8 +3229,8 @@
           ]
         },
         {
-          "id": 1718788,
-          "title": "LATE NIGHT WITH NOBODY",
+          "id": 1866411,
+          "title": "It's Just A Movie",
           "releaseDate": "2026-12-01",
           "firstDigitalDate": "2026-12-01",
           "monthDigitalEvents": [
@@ -3250,10 +3242,10 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.8597,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/8nRiv0tEhwZdc8QIYT0RnCxPV8N.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1718788",
-          "letterboxdUrl": "https://letterboxd.com/search/LATE%20NIGHT%20WITH%20NOBODY/",
+          "popularity": 0.0514,
+          "posterUrl": "",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1866411",
+          "letterboxdUrl": "https://letterboxd.com/search/It's%20Just%20A%20Movie/",
           "providers": []
         },
         {
@@ -3270,10 +3262,30 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.3698,
+          "popularity": 0.4197,
           "posterUrl": "https://image.tmdb.org/t/p/w185/fv9YmUXvTJuUABELF9aBiCtqfPR.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1760937",
           "letterboxdUrl": "https://letterboxd.com/search/Merry%20Christmas%2C%20Dude./",
+          "providers": []
+        },
+        {
+          "id": 1855913,
+          "title": "Michael Glatzmaier: Live at the Blue Door Theater",
+          "releaseDate": "2026-12-01",
+          "firstDigitalDate": "2026-12-01",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-01",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.1918,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/91Wy8ti5iSe0OUu1a9cbPHCeqiE.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1855913",
+          "letterboxdUrl": "https://letterboxd.com/search/Michael%20Glatzmaier%3A%20Live%20at%20the%20Blue%20Door%20Theater/",
           "providers": []
         },
         {
@@ -3288,9 +3300,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.544,
-          "voteCount": 1183,
-          "popularity": 33.7268,
+          "voteAverage": 7.536,
+          "voteCount": 1186,
+          "popularity": 32.0429,
           "posterUrl": "https://image.tmdb.org/t/p/w185/pu2VxGlpGwffOx292w18b1tv96j.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1288445",
           "letterboxdUrl": "https://letterboxd.com/search/Mutiny/",
@@ -3316,7 +3328,7 @@
           ],
           "voteAverage": 8.5,
           "voteCount": 2,
-          "popularity": 0.974,
+          "popularity": 1.2044,
           "posterUrl": "https://image.tmdb.org/t/p/w185/qWo7cco1odg9IKob0x1aVtuOCLW.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1596295",
           "letterboxdUrl": "https://letterboxd.com/search/One%20in%20a%20Million/",
@@ -3336,7 +3348,7 @@
           ],
           "voteAverage": 8,
           "voteCount": 1,
-          "popularity": 0.395,
+          "popularity": 0.4491,
           "posterUrl": "https://image.tmdb.org/t/p/w185/UBENoUEUUk7YojDi2klnjpODyw.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1358579",
           "letterboxdUrl": "https://letterboxd.com/search/Or%20Something/",
@@ -3359,7 +3371,7 @@
           ],
           "voteAverage": 6,
           "voteCount": 16,
-          "popularity": 1.1355,
+          "popularity": 1.4126,
           "posterUrl": "https://image.tmdb.org/t/p/w185/gQRaEoRd1fv1A3orWOA9AdSrIjz.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1073572",
           "letterboxdUrl": "https://letterboxd.com/search/Out%20Standing/",
@@ -3379,7 +3391,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.0745,
+          "popularity": 0.0695,
           "posterUrl": "https://image.tmdb.org/t/p/w185/qC1ZbQbcVGPoN9GtM1A3qJiiWQR.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1857671",
           "letterboxdUrl": "https://letterboxd.com/search/plastic%20bags%20drifting%20through%20the%20wind%2C%20sixteen%20miles%20away%20on%20sixteen%20millimeter/",
@@ -3399,7 +3411,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.1422,
+          "popularity": 0.3236,
           "posterUrl": "https://image.tmdb.org/t/p/w185/73mifVU6kmLSaXtLeII5AUfklJO.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1858228",
           "letterboxdUrl": "https://letterboxd.com/search/Purple%20Bummer/",
@@ -3419,7 +3431,7 @@
           ],
           "voteAverage": 8.282,
           "voteCount": 55,
-          "popularity": 1.0277,
+          "popularity": 1.2175,
           "posterUrl": "https://image.tmdb.org/t/p/w185/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1426451",
           "letterboxdUrl": "https://letterboxd.com/search/Risa%20and%20the%20Wind%20Phone/",
@@ -3437,9 +3449,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 6.667,
+          "voteAverage": 4.5,
           "voteCount": 3,
-          "popularity": 3.4129,
+          "popularity": 2.6463,
           "posterUrl": "https://image.tmdb.org/t/p/w185/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1596266",
           "letterboxdUrl": "https://letterboxd.com/search/Seized/",
@@ -3462,7 +3474,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.4664,
+          "popularity": 0.3589,
           "posterUrl": "https://image.tmdb.org/t/p/w185/qkDfikClvmUwPXngJVeqSZKCLii.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1702771",
           "letterboxdUrl": "https://letterboxd.com/search/Since%20We%E2%80%99ve%20No%20Place%20To%20Go/",
@@ -3481,8 +3493,8 @@
             }
           ],
           "voteAverage": 6.461,
-          "voteCount": 583,
-          "popularity": 157.3736,
+          "voteCount": 623,
+          "popularity": 104.7562,
           "posterUrl": "https://image.tmdb.org/t/p/w185/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1153576",
           "letterboxdUrl": "https://letterboxd.com/search/Street%20Fighter/",
@@ -3502,7 +3514,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2816,
+          "popularity": 0.2905,
           "posterUrl": "https://image.tmdb.org/t/p/w185/clEqVEuPSbaa7217SRm1mRFQYDK.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1693704",
           "letterboxdUrl": "https://letterboxd.com/search/Study%20Hall/",
@@ -3522,10 +3534,30 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2094,
+          "popularity": 0.3517,
           "posterUrl": "https://image.tmdb.org/t/p/w185/1t1OMX2I8btSdVu7dYAlUs9xrA2.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1793980",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Farm/",
+          "providers": []
+        },
+        {
+          "id": 1723863,
+          "title": "The Fated Hour",
+          "releaseDate": "2026-12-01",
+          "firstDigitalDate": "2026-12-01",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-01",
+              "note": "Shudder",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.5245,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/4QsLnxCyqtlt4AxOVYjOXkUtf6z.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1723863",
+          "letterboxdUrl": "https://letterboxd.com/search/The%20Fated%20Hour/",
           "providers": []
         },
         {
@@ -3542,7 +3574,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.3267,
+          "popularity": 0.2162,
           "posterUrl": "https://image.tmdb.org/t/p/w185/8993B1Socl3armCoCXB3uYW9zaH.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1857230",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Gen-Z%20Ai%20Backlash!/",
@@ -3560,9 +3592,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.7,
-          "voteCount": 16,
-          "popularity": 15.7083,
+          "voteAverage": 7.813,
+          "voteCount": 24,
+          "popularity": 9.7418,
           "posterUrl": "https://image.tmdb.org/t/p/w185/d0H0ItSIMgv9OXvvseDstol38PR.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1547905",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Night%20Driver/",
@@ -3582,7 +3614,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.7135,
+          "popularity": 0.6409,
           "posterUrl": "https://image.tmdb.org/t/p/w185/3GFyoBwbi9wR5UFT4DdAwYskuVU.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1795920",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Renaissance%20of%20Oddity%20Todd/",
@@ -3600,9 +3632,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.3,
-          "voteCount": 3,
-          "popularity": 8.7022,
+          "voteAverage": 7.625,
+          "voteCount": 4,
+          "popularity": 5.4926,
           "posterUrl": "https://image.tmdb.org/t/p/w185/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1249202",
           "letterboxdUrl": "https://letterboxd.com/search/Trust%20Me%2C%20I'm%20a%20Doctor/",
@@ -3620,9 +3652,9 @@
               "kind": "followup_digital"
             }
           ],
-          "voteAverage": 6.955,
-          "voteCount": 847,
-          "popularity": 32.0904,
+          "voteAverage": 6.946,
+          "voteCount": 853,
+          "popularity": 26.4454,
           "posterUrl": "https://image.tmdb.org/t/p/w185/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1283515",
           "letterboxdUrl": "https://letterboxd.com/search/Verity/",
@@ -3646,9 +3678,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.18,
-          "voteCount": 405,
-          "popularity": 163.7405,
+          "voteAverage": 7.187,
+          "voteCount": 446,
+          "popularity": 101.9636,
           "posterUrl": "https://image.tmdb.org/t/p/w185/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1255833",
           "letterboxdUrl": "https://letterboxd.com/search/Whalefall/",
@@ -3668,7 +3700,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.7199,
+          "popularity": 0.769,
           "posterUrl": "",
           "tmdbUrl": "https://www.themoviedb.org/movie/1592881",
           "letterboxdUrl": "https://letterboxd.com/search/Yellow%20Lights/",
@@ -3679,49 +3711,6 @@
     {
       "date": "2026-12-02",
       "movies": [
-        {
-          "id": 1861079,
-          "title": "Charli xcx: Live from Apple Music Hall",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 10,
-          "voteCount": 2,
-          "popularity": 0.6569,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/fkqnoxN1Rjqbc3UxqJVqIvMb7sR.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1861079",
-          "letterboxdUrl": "https://letterboxd.com/search/Charli%20xcx%3A%20Live%20from%20Apple%20Music%20Hall/",
-          "providers": []
-        },
-        {
-          "id": 1588626,
-          "title": "In a Holidaze",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "Netflix",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 6.5,
-          "voteCount": 77,
-          "popularity": 60.6559,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1588626",
-          "letterboxdUrl": "https://letterboxd.com/search/In%20a%20Holidaze/",
-          "providers": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ]
-        },
         {
           "id": 1422041,
           "title": "LA BOLA NEGRA",
@@ -3734,37 +3723,14 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.792,
-          "voteCount": 303,
-          "popularity": 42.7965,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+          "voteAverage": 7.806,
+          "voteCount": 324,
+          "popularity": 44.9374,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1422041",
           "letterboxdUrl": "https://letterboxd.com/search/LA%20BOLA%20NEGRA/",
           "providers": [
             "Netflix"
-          ]
-        },
-        {
-          "id": 1858155,
-          "title": "Making LA BOLA NEGRA",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.9479,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/sUwMy8EsWOvHYGzfLuG1akG58pd.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1858155",
-          "letterboxdUrl": "https://letterboxd.com/search/Making%20LA%20BOLA%20NEGRA/",
-          "providers": [
-            "Netflix",
-            "Netflix Standard with Ads"
           ]
         },
         {
@@ -3779,9 +3745,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 8.2,
+          "voteAverage": 8.4,
           "voteCount": 5,
-          "popularity": 5.588,
+          "popularity": 4.2319,
           "posterUrl": "https://image.tmdb.org/t/p/w185/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1841173",
           "letterboxdUrl": "https://letterboxd.com/search/Marcos%3A%20Another%20World%20Is%20Possible/",
@@ -3789,46 +3755,6 @@
             "Netflix",
             "Netflix Standard with Ads"
           ]
-        },
-        {
-          "id": 1337055,
-          "title": "Perfectly Imperfect",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 1.1947,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/qo3KUNbQGhXr1JVyFFNkINy5mGt.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1337055",
-          "letterboxdUrl": "https://letterboxd.com/search/Perfectly%20Imperfect/",
-          "providers": []
-        },
-        {
-          "id": 1809163,
-          "title": "Public Deadline",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "https://reveel.net/programs/1305428/public-deadline",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.1072,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/aTUqJehf51Op5PzVh2arz5JVrzi.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1809163",
-          "letterboxdUrl": "https://letterboxd.com/search/Public%20Deadline/",
-          "providers": []
         },
         {
           "id": 1340210,
@@ -3844,54 +3770,11 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.0832,
+          "popularity": 0.1437,
           "posterUrl": "https://image.tmdb.org/t/p/w185/phiov0dn7LuXBXz57gx7phcXOku.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1340210",
           "letterboxdUrl": "https://letterboxd.com/search/Razzmatazz/",
           "providers": []
-        },
-        {
-          "id": 1857666,
-          "title": "Ron Funches: Eat Cookies & Die",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.713,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/4yhZwYICKXi0kb1rAnULsivrrwR.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1857666",
-          "letterboxdUrl": "https://letterboxd.com/search/Ron%20Funches%3A%20Eat%20Cookies%20%26%20Die/",
-          "providers": []
-        },
-        {
-          "id": 1137888,
-          "title": "The Man with the Bag",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "Prime Video",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 6.554,
-          "voteCount": 230,
-          "popularity": 212.1767,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1137888",
-          "letterboxdUrl": "https://letterboxd.com/search/The%20Man%20with%20the%20Bag/",
-          "providers": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads"
-          ]
         },
         {
           "id": 1677118,
@@ -3905,39 +3788,15 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 6,
-          "voteCount": 4,
-          "popularity": 4.0525,
+          "voteAverage": 6.6,
+          "voteCount": 5,
+          "popularity": 3.9058,
           "posterUrl": "https://image.tmdb.org/t/p/w185/uzdFqMlymwy6j2xSdCyJNVFwL2E.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1677118",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Origin%20of%20Ultraman/",
           "providers": [
             "Netflix",
             "Netflix Standard with Ads"
-          ]
-        },
-        {
-          "id": 1771940,
-          "title": "Yes, Christmas",
-          "releaseDate": "2026-12-02",
-          "firstDigitalDate": "2026-12-02",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-02",
-              "note": "Streaming",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 5,
-          "voteCount": 1,
-          "popularity": 2.4084,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/jTtz6NpakVptYIiQmZcSy5EkeB1.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1771940",
-          "letterboxdUrl": "https://letterboxd.com/search/Yes%2C%20Christmas/",
-          "providers": [
-            "Amazon Prime Video",
-            "Amazon Prime Video with Ads",
-            "Passionflix Amazon Channel"
           ]
         }
       ]
@@ -3959,30 +3818,10 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.4278,
+          "popularity": 0.3804,
           "posterUrl": "https://image.tmdb.org/t/p/w185/2e7POokAUpMkAasTmfXDdMOZZna.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1525760",
           "letterboxdUrl": "https://letterboxd.com/search/1-DAY%20ADULT/",
-          "providers": []
-        },
-        {
-          "id": 1748253,
-          "title": "Bridged",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.7398,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/fYoyw2Yr2YC3xXewYyTYpdNpCPC.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1748253",
-          "letterboxdUrl": "https://letterboxd.com/search/Bridged/",
           "providers": []
         },
         {
@@ -3997,9 +3836,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.743,
-          "voteCount": 138,
-          "popularity": 13.0223,
+          "voteAverage": 6.842,
+          "voteCount": 142,
+          "popularity": 12.0458,
           "posterUrl": "https://image.tmdb.org/t/p/w185/uiMfhSn7Bu6GYoIuOUj1qb9Q9Pb.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1380417",
           "letterboxdUrl": "https://letterboxd.com/search/By%20Any%20Means/",
@@ -4011,30 +3850,8 @@
           ]
         },
         {
-          "id": 1801852,
-          "title": "Fraggle Rock: A Holiday Gift",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "Apple TV",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 8.3,
-          "voteCount": 3,
-          "popularity": 14.2802,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1801852",
-          "letterboxdUrl": "https://letterboxd.com/search/Fraggle%20Rock%3A%20A%20Holiday%20Gift/",
-          "providers": [
-            "Apple TV"
-          ]
-        },
-        {
-          "id": 1818957,
-          "title": "Gianmarco Soresi: God Forbid",
+          "id": 1741320,
+          "title": "Eye to Eye",
           "releaseDate": "2026-12-03",
           "firstDigitalDate": "2026-12-03",
           "monthDigitalEvents": [
@@ -4044,16 +3861,13 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 4.75,
-          "voteCount": 4,
-          "popularity": 2.8378,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1818957",
-          "letterboxdUrl": "https://letterboxd.com/search/Gianmarco%20Soresi%3A%20God%20Forbid/",
-          "providers": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ]
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.1534,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/aiAufijj3UnTSbtLZJ4KkcGy2iK.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1741320",
+          "letterboxdUrl": "https://letterboxd.com/search/Eye%20to%20Eye/",
+          "providers": []
         },
         {
           "id": 1596248,
@@ -4067,9 +3881,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.625,
+          "voteAverage": 7.813,
           "voteCount": 16,
-          "popularity": 2.9754,
+          "popularity": 3.4361,
           "posterUrl": "https://image.tmdb.org/t/p/w185/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1596248",
           "letterboxdUrl": "https://letterboxd.com/search/If%20I%20Go%20Will%20They%20Miss%20Me/",
@@ -4078,92 +3892,6 @@
             "ALLBLK Apple TV channel",
             "ALLBLK Amazon channel "
           ]
-        },
-        {
-          "id": 1780359,
-          "title": "Jão: Tales from the Void",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "Netflix",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 9.5,
-          "voteCount": 2,
-          "popularity": 3.5498,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/zlFKybFTTuQJVHClDfvX4BLbypi.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1780359",
-          "letterboxdUrl": "https://letterboxd.com/search/J%C3%A3o%3A%20Tales%20from%20the%20Void/",
-          "providers": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ]
-        },
-        {
-          "id": 1859982,
-          "title": "Klaxon",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.1594,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/2isNhrzuKk9RgaKS7JYiI8Amadd.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1859982",
-          "letterboxdUrl": "https://letterboxd.com/search/Klaxon/",
-          "providers": []
-        },
-        {
-          "id": 1591961,
-          "title": "My Crazy Feminist Girlfriend",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "Netflix",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 6.542,
-          "voteCount": 12,
-          "popularity": 22.8517,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1591961",
-          "letterboxdUrl": "https://letterboxd.com/search/My%20Crazy%20Feminist%20Girlfriend/",
-          "providers": [
-            "Netflix",
-            "Netflix Standard with Ads"
-          ]
-        },
-        {
-          "id": 1856495,
-          "title": "Next Semester",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.3177,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/vCdHaRUPIEaejYJh5NnP8w7viIk.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1856495",
-          "letterboxdUrl": "https://letterboxd.com/search/Next%20Semester/",
-          "providers": []
         },
         {
           "id": 1402181,
@@ -4177,9 +3905,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.7,
-          "voteCount": 32,
-          "popularity": 189.9074,
+          "voteAverage": 7.744,
+          "voteCount": 39,
+          "popularity": 168.1956,
           "posterUrl": "https://image.tmdb.org/t/p/w185/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1402181",
           "letterboxdUrl": "https://letterboxd.com/search/Scene/",
@@ -4200,9 +3928,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 5.6,
-          "voteCount": 11,
-          "popularity": 25.6338,
+          "voteAverage": 6.3,
+          "voteCount": 12,
+          "popularity": 24.232,
           "posterUrl": "https://image.tmdb.org/t/p/w185/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1616675",
           "letterboxdUrl": "https://letterboxd.com/search/Secrets/",
@@ -4225,35 +3953,11 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.6427,
+          "popularity": 1.543,
           "posterUrl": "https://image.tmdb.org/t/p/w185/uTJsqlCWkqdCr6h92K9SxuMW7cr.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1851847",
           "letterboxdUrl": "https://letterboxd.com/search/Strike%20Gold/",
           "providers": []
-        },
-        {
-          "id": 1768108,
-          "title": "The Christmas Ornament Library",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "Great American Pure Flix",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 6,
-          "voteCount": 2,
-          "popularity": 4.2484,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/n47ZghMcV2ZbKFt7LRNEMJuyJ5I.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1768108",
-          "letterboxdUrl": "https://letterboxd.com/search/The%20Christmas%20Ornament%20Library/",
-          "providers": [
-            "fuboTV",
-            "Pure Flix",
-            "Great American Pure Flix Amazon Channel"
-          ]
         },
         {
           "id": 1384216,
@@ -4267,9 +3971,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.179,
-          "voteCount": 1178,
-          "popularity": 41.9715,
+          "voteAverage": 7.151,
+          "voteCount": 1222,
+          "popularity": 40.4876,
           "posterUrl": "https://image.tmdb.org/t/p/w185/5O616X9vmRzQdB68PHzBewPittd.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1384216",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Dog%20Stars/",
@@ -4289,32 +3993,12 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 8,
-          "voteCount": 1,
-          "popularity": 2.6127,
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 2.2838,
           "posterUrl": "https://image.tmdb.org/t/p/w185/sjVZFosphZzsiTHjMaUM5aR9Lrt.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/869152",
           "letterboxdUrl": "https://letterboxd.com/search/Titans/",
-          "providers": []
-        },
-        {
-          "id": 1857584,
-          "title": "You're Fine",
-          "releaseDate": "2026-12-03",
-          "firstDigitalDate": "2026-12-03",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-03",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 0.2455,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/4ruPopNfikRyKfFvr70ZR4Lz631.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1857584",
-          "letterboxdUrl": "https://letterboxd.com/search/You're%20Fine/",
           "providers": []
         }
       ]
@@ -4334,9 +4018,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 5.278,
-          "voteCount": 9,
-          "popularity": 11.054,
+          "voteAverage": 5.318,
+          "voteCount": 11,
+          "popularity": 9.8558,
           "posterUrl": "https://image.tmdb.org/t/p/w185/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1732479",
           "letterboxdUrl": "https://letterboxd.com/search/14TH/",
@@ -4357,9 +4041,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.9,
-          "voteCount": 271,
-          "popularity": 7.9004,
+          "voteAverage": 7.888,
+          "voteCount": 273,
+          "popularity": 7.9656,
           "posterUrl": "https://image.tmdb.org/t/p/w185/297x0HIqSCp19pN9wlduK9PONRv.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1165369",
           "letterboxdUrl": "https://letterboxd.com/search/De%20Gaulle%3A%20Libert%C3%A9/",
@@ -4377,9 +4061,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 5.944,
-          "voteCount": 144,
-          "popularity": 13.1399,
+          "voteAverage": 5.9,
+          "voteCount": 149,
+          "popularity": 13.3816,
           "posterUrl": "https://image.tmdb.org/t/p/w185/pR7SIX3AwqdoD96OI44oLG98e7g.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1288059",
           "letterboxdUrl": "https://letterboxd.com/search/I%20Want%20Your%20Sex/",
@@ -4400,9 +4084,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.33,
-          "voteCount": 100,
-          "popularity": 5.5205,
+          "voteAverage": 6.311,
+          "voteCount": 103,
+          "popularity": 5.664,
           "posterUrl": "https://image.tmdb.org/t/p/w185/l1JFNC1SdgyXVr7BaD5ehaYBvOC.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/445466",
           "letterboxdUrl": "https://letterboxd.com/search/Idiots/",
@@ -4410,7 +4094,8 @@
             "Philo",
             "AMC Plus Apple TV channel",
             "AMC+ Amazon Channel",
-            "AMC+ Roku Premium Channel"
+            "AMC+ Roku Premium Channel",
+            "AMC+"
           ]
         },
         {
@@ -4427,7 +4112,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.15,
+          "popularity": 0.1926,
           "posterUrl": "https://image.tmdb.org/t/p/w185/aImhyc24fDS2fjqyexGs09WRhqr.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1772193",
           "letterboxdUrl": "https://letterboxd.com/search/Into%20the%20Unknown/",
@@ -4447,7 +4132,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.8284,
+          "popularity": 0.6042,
           "posterUrl": "https://image.tmdb.org/t/p/w185/o0oiGzx04uMQNEQlpR0IgEYGuLT.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1629350",
           "letterboxdUrl": "https://letterboxd.com/search/Jack%20Johnson%3A%20SURFILMUSIC/",
@@ -4467,7 +4152,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2607,
+          "popularity": 0.1664,
           "posterUrl": "https://image.tmdb.org/t/p/w185/Ap1sqfPgwDkjIg9saQ7fpk2a5Jq.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1803297",
           "letterboxdUrl": "https://letterboxd.com/search/Mermaids/",
@@ -4485,9 +4170,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 5.6,
-          "voteCount": 10,
-          "popularity": 21.8862,
+          "voteAverage": 5.4,
+          "voteCount": 15,
+          "popularity": 24.9518,
           "posterUrl": "https://image.tmdb.org/t/p/w185/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1796104",
           "letterboxdUrl": "https://letterboxd.com/search/Omega/",
@@ -4505,9 +4190,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.532,
-          "voteCount": 298,
-          "popularity": 11.1285,
+          "voteAverage": 6.5,
+          "voteCount": 300,
+          "popularity": 12.092,
           "posterUrl": "https://image.tmdb.org/t/p/w185/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1433367",
           "letterboxdUrl": "https://letterboxd.com/search/One%20Night%20Only/",
@@ -4528,9 +4213,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.2,
-          "voteCount": 198,
-          "popularity": 23.6125,
+          "voteAverage": 7.206,
+          "voteCount": 204,
+          "popularity": 22.6223,
           "posterUrl": "https://image.tmdb.org/t/p/w185/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1503762",
           "letterboxdUrl": "https://letterboxd.com/search/Sense%20and%20Sensibility/",
@@ -4553,7 +4238,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.7045,
+          "popularity": 0.8141,
           "posterUrl": "https://image.tmdb.org/t/p/w185/rm7wspdwng42kUldeC3y4DA2iQw.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1517721",
           "letterboxdUrl": "https://letterboxd.com/search/Sink/",
@@ -4573,7 +4258,7 @@
           ],
           "voteAverage": 6.5,
           "voteCount": 2,
-          "popularity": 2.6289,
+          "popularity": 2.2963,
           "posterUrl": "https://image.tmdb.org/t/p/w185/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1532787",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Bend%20in%20the%20River/",
@@ -4596,7 +4281,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.9169,
+          "popularity": 1.0298,
           "posterUrl": "https://image.tmdb.org/t/p/w185/i9LwVgncdIhZt63ra3OznAoaVxi.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1784120",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Outsider%20-%20An%20H.P.%20Lovecraft%20Tale/",
@@ -4616,34 +4301,11 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.864,
+          "popularity": 0.9061,
           "posterUrl": "https://image.tmdb.org/t/p/w185/m68UAVD5yKYh1SHCePs5HrmiOaO.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1662183",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Second%20Life%20of%20Freddie%20Nole/",
           "providers": []
-        },
-        {
-          "id": 1629109,
-          "title": "Unholy Night",
-          "releaseDate": "2026-12-04",
-          "firstDigitalDate": "2026-12-04",
-          "monthDigitalEvents": [
-            {
-              "date": "2026-12-04",
-              "note": "",
-              "kind": "first_digital"
-            }
-          ],
-          "voteAverage": 5.667,
-          "voteCount": 6,
-          "popularity": 9.1393,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/1629109",
-          "letterboxdUrl": "https://letterboxd.com/search/Unholy%20Night/",
-          "providers": [
-            "Philo",
-            "Shudder"
-          ]
         }
       ]
     },
@@ -4669,10 +4331,30 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2525,
+          "popularity": 0.1619,
           "posterUrl": "https://image.tmdb.org/t/p/w185/dwPljy6OB2t0z6Ysv7Robyfqhmp.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1755859",
           "letterboxdUrl": "https://letterboxd.com/search/Rainbow%20Dash%20Presents%3A%20The%20Big%20Little%20Pony%20Hippo%20Film/",
+          "providers": []
+        },
+        {
+          "id": 1664824,
+          "title": "Somebody Pick Up The Phone Already",
+          "releaseDate": "2026-12-05",
+          "firstDigitalDate": "2026-12-05",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-05",
+              "note": "H.P. Lovecraft Film Festival",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.3514,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/y8rxTCHZqYurlgAa2GKcQ6lo3J8.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1664824",
+          "letterboxdUrl": "https://letterboxd.com/search/Somebody%20Pick%20Up%20The%20Phone%20Already/",
           "providers": []
         }
       ]
@@ -4694,11 +4376,12 @@
           ],
           "voteAverage": 6.237,
           "voteCount": 501,
-          "popularity": 5.3115,
+          "popularity": 6.1235,
           "posterUrl": "https://image.tmdb.org/t/p/w185/epGF8vv3caKLm6X8PKbD5xirFLa.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1013601",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Alto%20Knights/",
           "providers": [
+            "Hulu",
             "HBO Max Amazon Channel",
             "Cinemax Amazon Channel",
             "HBO Max",
@@ -4717,13 +4400,15 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.204,
-          "voteCount": 243,
-          "popularity": 3.5268,
+          "voteAverage": 7.202,
+          "voteCount": 247,
+          "popularity": 4.0968,
           "posterUrl": "https://image.tmdb.org/t/p/w185/haS6bnqDqZoi5sYcCPJWaj2yMbB.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1122099",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Ballad%20of%20Wallis%20Island/",
-          "providers": []
+          "providers": [
+            "Hulu"
+          ]
         }
       ]
     },
@@ -4742,13 +4427,16 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 9.074,
-          "voteCount": 521,
-          "popularity": 19.6211,
+          "voteAverage": 9.1,
+          "voteCount": 527,
+          "popularity": 22.0279,
           "posterUrl": "https://image.tmdb.org/t/p/w185/360qdtu2hLnqMu8SVHMywn420w1.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1560520",
           "letterboxdUrl": "https://letterboxd.com/search/Batman%3A%20Knightfall%20Part%201%3A%20Knightfall/",
-          "providers": []
+          "providers": [
+            "HBO Max Amazon Channel",
+            "HBO Max"
+          ]
         },
         {
           "id": 857800,
@@ -4764,11 +4452,14 @@
           ],
           "voteAverage": 7.4,
           "voteCount": 156,
-          "popularity": 2.3,
+          "popularity": 2.3272,
           "posterUrl": "https://image.tmdb.org/t/p/w185/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/857800",
           "letterboxdUrl": "https://letterboxd.com/search/Becoming%20Led%20Zeppelin/",
-          "providers": []
+          "providers": [
+            "Netflix",
+            "Hulu"
+          ]
         },
         {
           "id": 1515899,
@@ -4782,16 +4473,36 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 8.5,
+          "voteAverage": 8.397,
           "voteCount": 92,
-          "popularity": 4.2567,
+          "popularity": 4.6808,
           "posterUrl": "https://image.tmdb.org/t/p/w185/zfFvltKHntGBupFuubx3r61v48e.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1515899",
           "letterboxdUrl": "https://letterboxd.com/search/Billie%20Eilish%20-%20Hit%20Me%20Hard%20and%20Soft%3A%20The%20Tour%20(Live%20in%203D)/",
           "providers": [
-            "Paramount Plus Premium",
-            "Paramount Plus Essential"
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads"
           ]
+        },
+        {
+          "id": 1435185,
+          "title": "Kobe!",
+          "releaseDate": "2026-12-07",
+          "firstDigitalDate": "2026-12-07",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-07",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.2422,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/gTWdGTsWdiPqb30zVxpjxwVdQ4U.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1435185",
+          "letterboxdUrl": "https://letterboxd.com/search/Kobe!/",
+          "providers": []
         },
         {
           "id": 1304313,
@@ -4805,15 +4516,17 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.8,
-          "voteCount": 2912,
-          "popularity": 17.2309,
+          "voteAverage": 7.781,
+          "voteCount": 2917,
+          "popularity": 15.2707,
           "posterUrl": "https://image.tmdb.org/t/p/w185/lTQoEczVEnkuxHFEGgWYfJB98tL.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1304313",
           "letterboxdUrl": "https://letterboxd.com/search/Lee%20Cronin's%20The%20Mummy/",
           "providers": [
+            "Amazon Prime Video",
             "HBO Max Amazon Channel",
-            "HBO Max"
+            "HBO Max",
+            "Amazon Prime Video with Ads"
           ]
         },
         {
@@ -4828,12 +4541,32 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.969,
-          "voteCount": 163,
-          "popularity": 7.8135,
+          "voteAverage": 8.1,
+          "voteCount": 183,
+          "popularity": 16.6379,
           "posterUrl": "https://image.tmdb.org/t/p/w185/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1755291",
           "letterboxdUrl": "https://letterboxd.com/search/NAZA/",
+          "providers": []
+        },
+        {
+          "id": 1866654,
+          "title": "Nobody Needs to Know",
+          "releaseDate": "2026-12-07",
+          "firstDigitalDate": "2026-07-24",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-07",
+              "note": "Youtube",
+              "kind": "streaming_drop"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0.0645,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/uW1NA9fnVZuzEHb28Pgip8B1hyp.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1866654",
+          "letterboxdUrl": "https://letterboxd.com/search/Nobody%20Needs%20to%20Know/",
           "providers": []
         },
         {
@@ -4848,14 +4581,16 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.668,
-          "voteCount": 2090,
-          "popularity": 19.7573,
+          "voteAverage": 7.664,
+          "voteCount": 2097,
+          "popularity": 21.0279,
           "posterUrl": "https://image.tmdb.org/t/p/w185/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1290821",
           "letterboxdUrl": "https://letterboxd.com/search/Shelter/",
           "providers": [
+            "Amazon Prime Video",
             "Starz Amazon Channel",
+            "Amazon Prime Video with Ads",
             "Starz Apple TV channel"
           ]
         }
@@ -4864,6 +4599,26 @@
     {
       "date": "2026-12-08",
       "movies": [
+        {
+          "id": 1873371,
+          "title": "Chris Tcholakian Spends 24 Hours as a Twitch Streamer",
+          "releaseDate": "2026-12-08",
+          "firstDigitalDate": "2026-12-08",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-08",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 0,
+          "posterUrl": "",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1873371",
+          "letterboxdUrl": "https://letterboxd.com/search/Chris%20Tcholakian%20Spends%2024%20Hours%20as%20a%20Twitch%20Streamer/",
+          "providers": []
+        },
         {
           "id": 1400940,
           "title": "Clayface",
@@ -4876,9 +4631,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.611,
-          "voteCount": 741,
-          "popularity": 236.1507,
+          "voteAverage": 7.7,
+          "voteCount": 891,
+          "popularity": 237.1025,
           "posterUrl": "https://image.tmdb.org/t/p/w185/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1400940",
           "letterboxdUrl": "https://letterboxd.com/search/Clayface/",
@@ -4898,10 +4653,32 @@
           ],
           "voteAverage": 8.3,
           "voteCount": 14,
-          "popularity": 12.8971,
+          "popularity": 25.9815,
           "posterUrl": "https://image.tmdb.org/t/p/w185/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1697911",
           "letterboxdUrl": "https://letterboxd.com/search/Drummer%20Boy/",
+          "providers": [
+            "Angel Studios"
+          ]
+        },
+        {
+          "id": 1437511,
+          "title": "How to Rob a Bank",
+          "releaseDate": "2026-12-08",
+          "firstDigitalDate": "2026-12-08",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-08",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 6.386,
+          "voteCount": 132,
+          "popularity": 122.9274,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1437511",
+          "letterboxdUrl": "https://letterboxd.com/search/How%20to%20Rob%20a%20Bank/",
           "providers": []
         },
         {
@@ -4916,9 +4693,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 6.3,
-          "voteCount": 38,
-          "popularity": 14.7779,
+          "voteAverage": 6.008,
+          "voteCount": 64,
+          "popularity": 62.2627,
           "posterUrl": "https://image.tmdb.org/t/p/w185/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/858035",
           "letterboxdUrl": "https://letterboxd.com/search/Klara%20and%20the%20Sun/",
@@ -4936,9 +4713,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 6.333,
-          "voteCount": 3,
-          "popularity": 1.0701,
+          "voteAverage": 6.25,
+          "voteCount": 4,
+          "popularity": 0.9119,
           "posterUrl": "https://image.tmdb.org/t/p/w185/shJB0w3AgNBIvZw6uffu2EdnqLN.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1297474",
           "letterboxdUrl": "https://letterboxd.com/search/Lunar%20Sway/",
@@ -4959,13 +4736,16 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 0,
-          "voteCount": 0,
-          "popularity": 2.9036,
+          "voteAverage": 7.5,
+          "voteCount": 2,
+          "popularity": 7.849,
           "posterUrl": "https://image.tmdb.org/t/p/w185/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1601652",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Baddest%20Speechwriter%20of%20All/",
-          "providers": []
+          "providers": [
+            "Netflix",
+            "Netflix Standard with Ads"
+          ]
         },
         {
           "id": 791523,
@@ -4979,9 +4759,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 8.449,
-          "voteCount": 355,
-          "popularity": 44.9205,
+          "voteAverage": 8.327,
+          "voteCount": 388,
+          "popularity": 106.7207,
           "posterUrl": "https://image.tmdb.org/t/p/w185/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/791523",
           "letterboxdUrl": "https://letterboxd.com/search/Wildwood/",
@@ -4999,9 +4779,9 @@
               "kind": "followup_digital"
             }
           ],
-          "voteAverage": 6.578,
-          "voteCount": 115,
-          "popularity": 13.4522,
+          "voteAverage": 6.556,
+          "voteCount": 116,
+          "popularity": 12.4406,
           "posterUrl": "https://image.tmdb.org/t/p/w185/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1437396",
           "letterboxdUrl": "https://letterboxd.com/search/Your%20Mother%20Your%20Mother%20Your%20Mother/",
@@ -5026,7 +4806,7 @@
           ],
           "voteAverage": 5,
           "voteCount": 3,
-          "popularity": 1.2895,
+          "popularity": 1.2796,
           "posterUrl": "https://image.tmdb.org/t/p/w185/yzvKrIFvHQwUuibOoHX9xSx0JQ3.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1500908",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Vile/",
@@ -5051,7 +4831,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.3288,
+          "popularity": 0.3696,
           "posterUrl": "https://image.tmdb.org/t/p/w185/cjMPn7PkiPwYP1eeB8DKeVF3O4b.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1852438",
           "letterboxdUrl": "https://letterboxd.com/search/Catching%20the%20Beetlejorse/",
@@ -5069,9 +4849,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.143,
-          "voteCount": 42,
-          "popularity": 3.8716,
+          "voteAverage": 7.3,
+          "voteCount": 41,
+          "popularity": 3.7788,
           "posterUrl": "https://image.tmdb.org/t/p/w185/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/947502",
           "letterboxdUrl": "https://letterboxd.com/search/In%20Waves/",
@@ -5091,7 +4871,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 2.9228,
+          "popularity": 2.6854,
           "posterUrl": "https://image.tmdb.org/t/p/w185/cajYwxP5Fj4v5fFL3Jr7EqUcLdG.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1158642",
           "letterboxdUrl": "https://letterboxd.com/search/Jean-Michel%20Basquiat/",
@@ -5111,7 +4891,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.3415,
+          "popularity": 0.2655,
           "posterUrl": "https://image.tmdb.org/t/p/w185/pirpicFbO87Y2gIJtIRtHSUzNig.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1741953",
           "letterboxdUrl": "https://letterboxd.com/search/Path%20of%20Titans%204%20-%20DUCK%20DYNASTY/",
@@ -5129,9 +4909,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.1,
-          "voteCount": 434,
-          "popularity": 20.7556,
+          "voteAverage": 7.158,
+          "voteCount": 436,
+          "popularity": 17.7484,
           "posterUrl": "https://image.tmdb.org/t/p/w185/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1302904",
           "letterboxdUrl": "https://letterboxd.com/search/Practical%20Magic%202/",
@@ -5151,7 +4931,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 1.0507,
+          "popularity": 1.1465,
           "posterUrl": "https://image.tmdb.org/t/p/w185/xe43Kvbi10VSMeOgqblZfldTqA7.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1015887",
           "letterboxdUrl": "https://letterboxd.com/search/Red%20Snow/",
@@ -5176,7 +4956,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.4932,
+          "popularity": 0.4462,
           "posterUrl": "https://image.tmdb.org/t/p/w185/AwkkDjzyivcKx998ej0944i0hFx.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1501953",
           "letterboxdUrl": "https://letterboxd.com/search/Marrow/",
@@ -5196,7 +4976,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 1.496,
+          "popularity": 1.3539,
           "posterUrl": "https://image.tmdb.org/t/p/w185/dm3eA2TS4RkUpgtiQlBgzvo7XOi.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1629043",
           "letterboxdUrl": "https://letterboxd.com/search/Phoenix%20Jones%3A%20The%20Rise%20and%20Fall%20of%20a%20Real%20Life%20Superhero/",
@@ -5207,6 +4987,29 @@
     {
       "date": "2026-12-14",
       "movies": [
+        {
+          "id": 1397485,
+          "title": "Girls Like Girls",
+          "releaseDate": "2026-12-14",
+          "firstDigitalDate": "2026-07-07",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-14",
+              "note": "Netflix",
+              "kind": "streaming_drop"
+            }
+          ],
+          "voteAverage": 7.5,
+          "voteCount": 102,
+          "popularity": 7.672,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1397485",
+          "letterboxdUrl": "https://letterboxd.com/search/Girls%20Like%20Girls/",
+          "providers": [
+            "Peacock Premium",
+            "Peacock Premium Plus"
+          ]
+        },
         {
           "id": 1010755,
           "title": "The Strangers: Chapter 3",
@@ -5219,18 +5022,15 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 5.944,
+          "voteAverage": 5.9,
           "voteCount": 360,
-          "popularity": 6.1041,
+          "popularity": 6.2738,
           "posterUrl": "https://image.tmdb.org/t/p/w185/dWi4D1rUX1Pg4MaafpwwssqJ9lv.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1010755",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Strangers%3A%20Chapter%203/",
           "providers": [
-            "Philo",
             "Starz Amazon Channel",
-            "Starz",
-            "Starz Apple TV channel",
-            "Starz Roku Premium Channel"
+            "Starz Apple TV channel"
           ]
         }
       ]
@@ -5252,7 +5052,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2533,
+          "popularity": 0.2822,
           "posterUrl": "https://image.tmdb.org/t/p/w185/wL3tMqmOSa0EGrovtubGcD8AM4t.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1405753",
           "letterboxdUrl": "https://letterboxd.com/search/American%20Theater/",
@@ -5272,7 +5072,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.1777,
+          "popularity": 0.338,
           "posterUrl": "https://image.tmdb.org/t/p/w185/8kerlNywVpDVBqYLIVQAhIyU2EP.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1376085",
           "letterboxdUrl": "https://letterboxd.com/search/Entre%20las%20v%C3%ADas%3A%20La%20historia%20del%20tren%20en%20Puerto%20Rico/",
@@ -5290,9 +5090,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 8.2,
-          "voteCount": 126,
-          "popularity": 29.7062,
+          "voteAverage": 8.269,
+          "voteCount": 130,
+          "popularity": 27.7339,
           "posterUrl": "https://image.tmdb.org/t/p/w185/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1286656",
           "letterboxdUrl": "https://letterboxd.com/search/I%20Play%20Rocky/",
@@ -5312,10 +5112,30 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.2987,
+          "popularity": 0.4921,
           "posterUrl": "https://image.tmdb.org/t/p/w185/mVSp6B2w60LSRbRSEVVoPOT5v7l.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1731343",
           "letterboxdUrl": "https://letterboxd.com/search/Namaslay/",
+          "providers": []
+        },
+        {
+          "id": 1381273,
+          "title": "Paper Tiger",
+          "releaseDate": "2026-12-15",
+          "firstDigitalDate": "2026-12-15",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-15",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 7,
+          "voteCount": 79,
+          "popularity": 15.8069,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1381273",
+          "letterboxdUrl": "https://letterboxd.com/search/Paper%20Tiger/",
           "providers": []
         },
         {
@@ -5330,12 +5150,32 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 6,
-          "voteCount": 8,
-          "popularity": 10.2372,
+          "voteAverage": 6.389,
+          "voteCount": 9,
+          "popularity": 9.0143,
           "posterUrl": "https://image.tmdb.org/t/p/w185/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1379486",
           "letterboxdUrl": "https://letterboxd.com/search/Victorian%20Psycho/",
+          "providers": []
+        },
+        {
+          "id": 1760638,
+          "title": "You Can't Leave",
+          "releaseDate": "2026-12-15",
+          "firstDigitalDate": "2026-12-15",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-15",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 10,
+          "voteCount": 1,
+          "popularity": 2.7008,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/n8X4geolvhtAdcQ4mg8LnLv7gAE.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1760638",
+          "letterboxdUrl": "https://letterboxd.com/search/You%20Can't%20Leave/",
           "providers": []
         }
       ]
@@ -5355,9 +5195,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.2,
-          "voteCount": 1474,
-          "popularity": 18.583,
+          "voteAverage": 6.198,
+          "voteCount": 1478,
+          "popularity": 18.9862,
           "posterUrl": "https://image.tmdb.org/t/p/w185/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1159559",
           "letterboxdUrl": "https://letterboxd.com/search/Scream%207/",
@@ -5385,7 +5225,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.0797,
+          "popularity": 0.1952,
           "posterUrl": "https://image.tmdb.org/t/p/w185/v3o02TchvmDwTbU6EiDoJAoLD1X.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1799456",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Interview/",
@@ -5408,9 +5248,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 5.688,
-          "voteCount": 8,
-          "popularity": 5.4906,
+          "voteAverage": 5.929,
+          "voteCount": 7,
+          "popularity": 6.4683,
           "posterUrl": "https://image.tmdb.org/t/p/w185/Aqth7r2pr79YPYj6WPGDs23F4Wb.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1403676",
           "letterboxdUrl": "https://letterboxd.com/search/April%20X/",
@@ -5430,10 +5270,30 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.3703,
+          "popularity": 0.5119,
           "posterUrl": "https://image.tmdb.org/t/p/w185/5gTW5StxGGpF7ka68ihE1pq5Db9.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1698595",
           "letterboxdUrl": "https://letterboxd.com/search/Carnal%20Inferno/",
+          "providers": []
+        },
+        {
+          "id": 1204680,
+          "title": "Coyote vs. Acme",
+          "releaseDate": "2026-12-18",
+          "firstDigitalDate": "2026-09-29",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-18",
+              "note": "Paramount+",
+              "kind": "streaming_drop"
+            }
+          ],
+          "voteAverage": 8.1,
+          "voteCount": 1664,
+          "popularity": 32.0046,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1204680",
+          "letterboxdUrl": "https://letterboxd.com/search/Coyote%20vs.%20Acme/",
           "providers": []
         },
         {
@@ -5448,9 +5308,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 6.167,
-          "voteCount": 6,
-          "popularity": 6.0958,
+          "voteAverage": 6.8,
+          "voteCount": 5,
+          "popularity": 5.164,
           "posterUrl": "https://image.tmdb.org/t/p/w185/bo0H9q5bKJNmdmx1dupzuOQQrir.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1481529",
           "letterboxdUrl": "https://letterboxd.com/search/Frostbite/",
@@ -5468,9 +5328,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.4,
+          "voteAverage": 6.37,
           "voteCount": 142,
-          "popularity": 6.0462,
+          "popularity": 5.7001,
           "posterUrl": "https://image.tmdb.org/t/p/w185/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1227877",
           "letterboxdUrl": "https://letterboxd.com/search/I%20Love%20Boosters/",
@@ -5490,7 +5350,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.322,
+          "popularity": 0.4024,
           "posterUrl": "https://image.tmdb.org/t/p/w185/qL3a6ALWKMglavdJKgRhAXI7AQG.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1462276",
           "letterboxdUrl": "https://letterboxd.com/search/Isaiah%E2%80%99s%20Phone/",
@@ -5508,32 +5368,32 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.554,
+          "voteAverage": 6.375,
           "voteCount": 28,
-          "popularity": 3.3803,
+          "popularity": 3.9111,
           "posterUrl": "https://image.tmdb.org/t/p/w185/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1432474",
           "letterboxdUrl": "https://letterboxd.com/search/Nimrods/",
           "providers": []
         },
         {
-          "id": 940009,
-          "title": "Ray Gunn",
+          "id": 1614487,
+          "title": "The Alice Paradox",
           "releaseDate": "2026-12-18",
           "firstDigitalDate": "2026-12-18",
           "monthDigitalEvents": [
             {
               "date": "2026-12-18",
-              "note": "Netflix",
+              "note": "",
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 9.2,
-          "voteCount": 8,
-          "popularity": 46.1754,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-          "tmdbUrl": "https://www.themoviedb.org/movie/940009",
-          "letterboxdUrl": "https://letterboxd.com/search/Ray%20Gunn/",
+          "voteAverage": 0,
+          "voteCount": 0,
+          "popularity": 1.4443,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/cJKvYY6AyKkfz1BxA9xtqBPUQWx.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1614487",
+          "letterboxdUrl": "https://letterboxd.com/search/The%20Alice%20Paradox/",
           "providers": []
         }
       ]
@@ -5553,9 +5413,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.886,
-          "voteCount": 57,
-          "popularity": 3.3169,
+          "voteAverage": 7.955,
+          "voteCount": 56,
+          "popularity": 2.9967,
           "posterUrl": "https://image.tmdb.org/t/p/w185/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1405769",
           "letterboxdUrl": "https://letterboxd.com/search/I%20Can%20Only%20Imagine%202/",
@@ -5579,9 +5439,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.225,
-          "voteCount": 1034,
-          "popularity": 9.0169,
+          "voteAverage": 7.224,
+          "voteCount": 1038,
+          "popularity": 8.5656,
           "posterUrl": "https://image.tmdb.org/t/p/w185/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1368314",
           "letterboxdUrl": "https://letterboxd.com/search/Passenger/",
@@ -5611,7 +5471,7 @@
           ],
           "voteAverage": 5,
           "voteCount": 1,
-          "popularity": 0.8003,
+          "popularity": 0.8792,
           "posterUrl": "https://image.tmdb.org/t/p/w185/suAHKP6kxUH4TGdu16SMP1w81JS.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1560615",
           "letterboxdUrl": "https://letterboxd.com/search/Jump%20Scare/",
@@ -5629,9 +5489,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 5.749,
-          "voteCount": 193,
-          "popularity": 11.7682,
+          "voteAverage": 5.77,
+          "voteCount": 198,
+          "popularity": 10.8341,
           "posterUrl": "https://image.tmdb.org/t/p/w185/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1284046",
           "letterboxdUrl": "https://letterboxd.com/search/Onslaught/",
@@ -5651,7 +5511,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.3456,
+          "popularity": 0.4481,
           "posterUrl": "https://image.tmdb.org/t/p/w185/qWDe23ws4Q0JEbiJzYnB0BXjTzo.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1816197",
           "letterboxdUrl": "https://letterboxd.com/search/Shrimp%20Toast/",
@@ -5669,9 +5529,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.267,
-          "voteCount": 45,
-          "popularity": 28.1452,
+          "voteAverage": 7.326,
+          "voteCount": 46,
+          "popularity": 26.5634,
           "posterUrl": "https://image.tmdb.org/t/p/w185/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1117898",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Cat%20in%20the%20Hat/",
@@ -5695,11 +5555,36 @@
             }
           ],
           "voteAverage": 7.8,
-          "voteCount": 47,
-          "popularity": 42.5808,
+          "voteCount": 48,
+          "popularity": 34.1906,
           "posterUrl": "https://image.tmdb.org/t/p/w185/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1457866",
           "letterboxdUrl": "https://letterboxd.com/search/THE%20FURTHER%20MIS-ADVENTURES%20OF%20CLIFF%20BOOTH/",
+          "providers": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "movies": [
+        {
+          "id": 1263337,
+          "title": "Heart of the Beast",
+          "releaseDate": "2026-12-24",
+          "firstDigitalDate": "2026-11-10",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-24",
+              "note": "Paramount+",
+              "kind": "streaming_drop"
+            }
+          ],
+          "voteAverage": 7.919,
+          "voteCount": 1480,
+          "popularity": 68.516,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1263337",
+          "letterboxdUrl": "https://letterboxd.com/search/Heart%20of%20the%20Beast/",
           "providers": []
         }
       ]
@@ -5720,8 +5605,8 @@
             }
           ],
           "voteAverage": 6.6,
-          "voteCount": 75,
-          "popularity": 7.0218,
+          "voteCount": 74,
+          "popularity": 6.1178,
           "posterUrl": "https://image.tmdb.org/t/p/w185/uhx4YjT9YbSxrKVE7GWJdjI412J.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1341138",
           "letterboxdUrl": "https://letterboxd.com/search/Spa%20Weekend/",
@@ -5741,7 +5626,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 1.0958,
+          "popularity": 0.8416,
           "posterUrl": "https://image.tmdb.org/t/p/w185/iGrSieRRsqjkKzIgXELba1MikWv.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1517753",
           "letterboxdUrl": "https://letterboxd.com/search/Split%20Rock/",
@@ -5764,9 +5649,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 5.717,
-          "voteCount": 122,
-          "popularity": 5.6969,
+          "voteAverage": 5.724,
+          "voteCount": 123,
+          "popularity": 5.9338,
           "posterUrl": "https://image.tmdb.org/t/p/w185/nSlKzxvXWOeDC9qZiwkhGuTAKkq.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1450527",
           "letterboxdUrl": "https://letterboxd.com/search/Forbidden%20Fruits/",
@@ -5796,9 +5681,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 6.627,
+          "voteAverage": 6.633,
           "voteCount": 154,
-          "popularity": 8.2321,
+          "popularity": 7.1498,
           "posterUrl": "https://image.tmdb.org/t/p/w185/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1124142",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Rivals%20of%20Amziah%20King/",
@@ -5816,9 +5701,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 5.603,
-          "voteCount": 516,
-          "popularity": 4.2993,
+          "voteAverage": 5.605,
+          "voteCount": 517,
+          "popularity": 5.838,
           "posterUrl": "https://image.tmdb.org/t/p/w185/n0WS2TsNcS6dtaZKzxipyO7LuCJ.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1244944",
           "letterboxdUrl": "https://letterboxd.com/search/The%20Woman%20in%20the%20Yard/",
@@ -5848,8 +5733,8 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.7195,
-          "posterUrl": "https://image.tmdb.org/t/p/w185/sg4jiHXsPFwHhT246BghrfyymXR.jpg",
+          "popularity": 0.8968,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/pHCg0CXOtw6VUgvh4z0eXWm0lN7.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1766439",
           "letterboxdUrl": "https://letterboxd.com/search/Dolphins%3A%20My%20Close%20Encounters/",
           "providers": []
@@ -5866,9 +5751,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 7.701,
-          "voteCount": 2848,
-          "popularity": 20.6988,
+          "voteAverage": 7.696,
+          "voteCount": 2854,
+          "popularity": 19.2216,
           "posterUrl": "https://image.tmdb.org/t/p/w185/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/931285",
           "letterboxdUrl": "https://letterboxd.com/search/Mortal%20Kombat%20II/",
@@ -5883,6 +5768,26 @@
       "date": "2026-12-29",
       "movies": [
         {
+          "id": 1497128,
+          "title": "Blockhead",
+          "releaseDate": "2026-12-29",
+          "firstDigitalDate": "2026-12-29",
+          "monthDigitalEvents": [
+            {
+              "date": "2026-12-29",
+              "note": "",
+              "kind": "first_digital"
+            }
+          ],
+          "voteAverage": 6.7,
+          "voteCount": 3,
+          "popularity": 0.9525,
+          "posterUrl": "https://image.tmdb.org/t/p/w185/8iLtITwcKNrZ3CiVqw2A0JZIYdF.jpg",
+          "tmdbUrl": "https://www.themoviedb.org/movie/1497128",
+          "letterboxdUrl": "https://letterboxd.com/search/Blockhead/",
+          "providers": []
+        },
+        {
           "id": 1248832,
           "title": "Digger",
           "releaseDate": "2026-12-29",
@@ -5894,9 +5799,9 @@
               "kind": "first_digital"
             }
           ],
-          "voteAverage": 7.47,
-          "voteCount": 550,
-          "popularity": 24.1094,
+          "voteAverage": 7.461,
+          "voteCount": 555,
+          "popularity": 27.1122,
           "posterUrl": "https://image.tmdb.org/t/p/w185/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1248832",
           "letterboxdUrl": "https://letterboxd.com/search/Digger/",
@@ -5914,9 +5819,9 @@
               "kind": "streaming_drop"
             }
           ],
-          "voteAverage": 8.436,
-          "voteCount": 7408,
-          "popularity": 237.8799,
+          "voteAverage": 8.432,
+          "voteCount": 7490,
+          "popularity": 217.2887,
           "posterUrl": "https://image.tmdb.org/t/p/w185/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/969681",
           "letterboxdUrl": "https://letterboxd.com/search/Spider-Man%3A%20Brand%20New%20Day/",
@@ -5941,7 +5846,7 @@
           ],
           "voteAverage": 0,
           "voteCount": 0,
-          "popularity": 0.1516,
+          "popularity": 0.2499,
           "posterUrl": "https://image.tmdb.org/t/p/w185/uvzQLdrIOtlcMve80LdfFdqFazF.jpg",
           "tmdbUrl": "https://www.themoviedb.org/movie/1780420",
           "letterboxdUrl": "https://letterboxd.com/search/Drury%20Lane/",
