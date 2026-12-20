@@ -2,7 +2,6 @@
 
 Fast static GitHub Pages site for current VOD movie releases, generated from TMDB data and hosted at `when-vod.normware.org`.
 
-![Latest desktop screenshot](docs/screenshots/home.png)
 
 ## What It Does
 
@@ -78,10 +77,8 @@ The workflow in `.github/workflows/pages.yml`:
 1. Installs Node dependencies.
 2. Builds the static site.
 3. Fetches previous/current/next month TMDB data.
-4. Generates refreshed screenshots with Playwright.
-5. Checks that the deployable `docs/` output has the expected domain, data, screenshots, legal redirects, and no browser-side TMDB API plumbing.
+5. Checks that the deployable `docs/` output has the expected domain, data, legal redirects, and no browser-side TMDB API plumbing.
 6. Publishes `docs/` to GitHub Pages.
-7. Commits generated `docs/data` and `docs/screenshots` changes on scheduled/manual runs.
 
 Configure GitHub Pages to deploy from GitHub Actions.
 
@@ -116,7 +113,7 @@ You can also run it manually from the GitHub Actions tab.
 
 ## Screenshot Workflow
 
-Screenshots are created with Playwright by serving the built `docs/` site locally, then capturing desktop and mobile views. The README points at `docs/screenshots/home.png`, so the displayed screenshot updates when the generated screenshot file changes.
+Screenshots are created with Playwright by serving the built `docs/` site locally, then capturing desktop and mobile views. Generate screenshots locally when needed. They are excluded from Git and the Pages workflow.
 
 Run locally:
 
@@ -143,3 +140,5 @@ scripts/fetch-data.js TMDB fetch and static JSON generation
 scripts/screenshots.js Playwright screenshot generation
 docs/                 generated GitHub Pages output
 ```
+
+The Pages workflow generates TMDB data on every deployment. Bookmark details expire 150 days after retrieval. Legacy bookmarks without an acquisition timestamp are discarded when the browser next opens the site.

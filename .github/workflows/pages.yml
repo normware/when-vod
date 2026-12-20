@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -43,30 +43,8 @@ jobs:
           WATCH_REGION: ${{ vars.WATCH_REGION || 'US' }}
           TMDB_LANGUAGE: ${{ vars.TMDB_LANGUAGE || 'en-US' }}
 
-      - name: Generate screenshots
-        id: screenshots
-        continue-on-error: true
-        timeout-minutes: 8
-        run: |
-          npm ci
-          npx playwright install --with-deps chromium
-          npm run screenshots
-
-      - name: Preserve previous screenshots on failure
-        if: steps.screenshots.outcome == 'failure'
-        run: |
-          echo "::warning::Screenshot refresh failed. Publishing with the previously committed screenshots."
-          git restore --source=HEAD -- docs/screenshots
-
       - name: Check publish output
         run: npm run check
-
-      - name: Commit generated data and screenshots
-        if: github.event_name != 'push'
-        uses: stefanzweifel/git-auto-commit-action@v7.2.1
-        with:
-          commit_message: "Update generated VOD data and screenshots [skip ci]"
-          file_pattern: docs/data docs/screenshots
 
       - name: Configure Pages
         uses: actions/configure-pages@v6.0.0

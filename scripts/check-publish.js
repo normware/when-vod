@@ -17,8 +17,6 @@ const requiredFiles = [
   "docs/assets/app.js",
   "docs/assets/styles.css",
   "docs/data/manifest.json",
-  "docs/screenshots/home.png",
-  "docs/screenshots/home-mobile.png",
   ...Object.keys(expectedLegal)
 ];
 

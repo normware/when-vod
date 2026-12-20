@@ -1,5 +1,6 @@
 const DATA_DIR = "/data";
 const STORAGE_KEY = "when-vod:bookmarks";
+const MAX_DATA_AGE = 150 * 86400000;
 const today = new Date();
 const todayKey = toMonthKey(today);
 
@@ -19,6 +20,7 @@ init().catch((error) => {
 
 async function init() {
   const page = app?.dataset.page || "static";
+  readBookmarks();
   await renderNav(page);
   if (!app) return;
 
@@ -61,6 +63,12 @@ async function renderMonth() {
   const manifest = await getManifest();
   const month = getRequestedMonth(manifest);
   monthData = await fetchJson(`${DATA_DIR}/${month}.json`);
+  const fetchedAt = Date.parse(monthData.generatedAt);
+  if (!Number.isFinite(fetchedAt) || fetchedAt > Date.now() || Date.now() >= fetchedAt + MAX_DATA_AGE) {
+    renderStatus("Movie data is temporarily unavailable.");
+    return;
+  }
+  monthData.movies = monthData.movies.map(movie => ({ ...movie, fetchedAt }));
   activeFilters = getInitialFiltersFromUrl();
 
   document.title = `${monthData.label} VOD releases - when-vod`;
@@ -231,7 +239,7 @@ function renderBookmarks() {
   app.innerHTML = `
     <section class="month-head" aria-labelledby="bookmarks-title">
       <div>
-        <p class="meta">localStorage only · no sync · no cookies</p>
+        <p class="meta">Saved on this device. Movie details expire 150 days after retrieval.</p>
         <h1 id="bookmarks-title">Bookmarks</h1>
       </div>
       <p class="meta">${movies.length} saved ${movies.length === 1 ? "movie" : "movies"}</p>
@@ -265,7 +273,18 @@ function scrollToToday() {
 
 function readBookmarks() {
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    const now = Date.now();
+    const entries = Object.entries(stored || {});
+    const valid = entries.filter(([, movie]) =>
+      Number.isFinite(movie?.fetchedAt) && movie.fetchedAt <= now &&
+      now < movie.fetchedAt + MAX_DATA_AGE
+    );
+    const bookmarks = Object.fromEntries(valid);
+    if (valid.length !== entries.length) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(bookmarks));
+    }
+    return bookmarks;
   } catch {
     return {};
   }
@@ -282,6 +301,7 @@ function toggleBookmark(movie) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(bookmarks));
     return false;
   }
+  if (!Number.isFinite(movie.fetchedAt) || Date.now() >= movie.fetchedAt + MAX_DATA_AGE) return false;
   bookmarks[movie.id] = movie;
   localStorage.setItem(STORAGE_KEY, JSON.stringify(bookmarks));
   return true;

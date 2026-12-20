@@ -91,7 +91,7 @@ async function fetchMonth(month) {
   movies.sort((a, b) => `${a.releaseDate}-${a.title}`.localeCompare(`${b.releaseDate}-${b.title}`));
 
   return {
-    generatedAt: new Date().toISOString(),
+    generatedAt: now.toISOString(),
     month,
     label: monthLabel(month),
     region,
